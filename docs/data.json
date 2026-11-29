@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-11-29T04:46:33.248Z",
+ "generatedAt": "2026-11-29T13:53:26.560Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=20"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
   {
@@ -156,16 +156,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-28T02:24:32.406Z",
    "postedAt": "2026-11-18T00:00:00.000Z"
-  },
-  {
-   "company": "Zebra Technologies",
-   "title": "Product Management Intern",
-   "location": "Lincolnshire, IL",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Product-Management_JR103660",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-26T19:37:51.955Z",
-   "postedAt": "2026-11-23T00:00:00.000Z"
   },
   {
    "company": "OpenSesame",
