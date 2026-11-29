@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T13:53:26.560Z",
+ "generatedAt": "2026-11-29T21:30:29.342Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -2096,16 +2096,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-10-01T00:49:44.761Z",
    "postedAt": "2026-09-30T22:08:30.000Z"
-  },
-  {
-   "company": "L3Harris Technologies",
-   "title": "Product Management Intern",
-   "location": "Rochester, NY",
-   "url": "https://jobs.l3harris.com/job/Rochester-Product-Management-Intern-(Rochester,-NY)-NY-14610-1839/1433689700/?ats=successfactors",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-30T17:42:09.508Z",
-   "postedAt": "2026-09-30T14:07:37.000Z"
   },
   {
    "company": "AHEAD",
