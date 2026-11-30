@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T21:30:29.342Z",
+ "generatedAt": "2026-11-30T02:56:35.215Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -686,16 +686,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-13T23:44:57.096Z",
    "postedAt": "2026-11-13T23:04:26.000Z"
-  },
-  {
-   "company": "Trane Technologies",
-   "title": "Product Management Engineering Co-op",
-   "location": "Pueblo, CO; Grand Rapids, MI",
-   "url": "https://careers.tranetechnologies.com/global/en/job/JR-10435",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-13T23:44:57.096Z",
-   "postedAt": "2026-11-13T23:09:30.000Z"
   },
   {
    "company": "Entegris",
