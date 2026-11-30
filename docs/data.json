@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T02:56:35.215Z",
+ "generatedAt": "2026-11-30T12:50:56.774Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -1216,16 +1216,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-10-31T07:47:26.083Z",
    "postedAt": "2026-10-16T19:10:00.000Z"
-  },
-  {
-   "company": "ASML",
-   "title": "Product Engineer Computational Model Intern",
-   "location": "San Jose, CA",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship--Product-Engineer-Computational-Model_J-00355245",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-31T01:51:06.760Z",
-   "postedAt": "2026-10-30T00:00:00.000Z"
   },
   {
    "company": "MANN+HUMMEL",
