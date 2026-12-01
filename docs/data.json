@@ -1,12 +1,43 @@
 {
- "generatedAt": "2026-11-30T12:50:56.774Z",
+ "generatedAt": "2026-12-01T03:23:01.978Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
+  "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Enterprise Holdings",
+   "title": "Product Management Intern",
+   "location": "St. Louis, MO",
+   "url": "https://us-erac.icims.com/jobs/592871/job?mobile=true&needsRedirect=false",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-01T03:23:01.978Z",
+   "postedAt": "2026-11-30T00:00:00.000Z"
+  },
+  {
+   "company": "Lattice Semiconductor",
+   "title": "Product Engineer Intern",
+   "location": "Hillsboro, OR",
+   "url": "https://latticesemi.wd5.myworkdayjobs.com/latticesemiconductorscareers/job/Hillsboro-OR/Intern---Product-Engineering_R-103602",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-01T03:23:01.978Z",
+   "postedAt": "2026-11-30T00:00:00.000Z"
+  },
+  {
+   "company": "Zebra Technologies",
+   "title": "Product Management Intern - Gen AI",
+   "location": "Holtsville, NY",
+   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Gen-AI--Product-Management_JR103655",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-01T03:23:01.978Z",
+   "postedAt": "2026-11-30T00:00:00.000Z"
+  },
   {
    "company": "Samsung",
    "title": "Technical Product Management Intern - D2C Shopping Experiences - Mobile & Consumer Electronics",
@@ -278,16 +309,6 @@
    "postedAt": "2026-11-24T19:18:20.000Z"
   },
   {
-   "company": "CarGurus",
-   "title": "Product Management Intern",
-   "location": "Boston, MA",
-   "url": "https://job-boards.greenhouse.io/ecjobb/jobs/8230686",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-24T15:26:16.510Z",
-   "postedAt": "2026-09-30T20:58:39.000Z"
-  },
-  {
    "company": "Blueprint AI (Mental Health)",
    "title": "Product Engineering Intern",
    "location": "Remote in USA",
@@ -336,26 +357,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-24T04:46:07.503Z",
    "postedAt": "2026-11-23T00:00:00.000Z"
-  },
-  {
-   "company": "John Deere",
-   "title": "Simulation Engineering Student Intern - Product Engineering",
-   "location": "Urbandale, IA",
-   "url": "https://johndeere.eightfold.ai/careers/job/137484510505",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-24T04:46:07.503Z",
-   "postedAt": "2026-11-23T23:23:34.000Z"
-  },
-  {
-   "company": "Nuro",
-   "title": "Technical Program Manager, Systems Intern",
-   "location": "Mountain View, California (HQ)",
-   "url": "https://nuro.ai/careersitem?gh_jid=8412577",
-   "kind": "intern",
-   "source": "Company board",
-   "firstSeen": "2026-11-24T04:46:07.503Z",
-   "postedAt": "2026-11-23T16:50:12-05:00"
   },
   {
    "company": "First Resonance",
@@ -646,16 +647,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-15T20:08:46.965Z",
    "postedAt": "2026-11-15T13:05:18.000Z"
-  },
-  {
-   "company": "Fanatics",
-   "title": "Product Intern",
-   "location": "NYC",
-   "url": "https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4507676009",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-15T20:08:46.965Z",
-   "postedAt": "2026-11-15T13:05:09.000Z"
   },
   {
    "company": "FieldPulse",
@@ -1098,16 +1089,6 @@
    "postedAt": "2026-11-06T23:41:41.000Z"
   },
   {
-   "company": "Salesforce",
-   "title": "Product Management Intern - Product Management",
-   "location": "SF; NYC",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/Futureforce_Internships/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-07T02:06:28.055Z",
-   "postedAt": "2026-11-06T00:00:00.000Z"
-  },
-  {
    "company": "TikTok",
    "title": "POI Content Product Manager Intern",
    "location": "San Jose, CA",
@@ -1196,6 +1177,16 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-03T01:17:05.465Z",
    "postedAt": "2026-11-02T00:00:00.000Z"
+  },
+  {
+   "company": "LexisNexis Risk Solutions",
+   "title": "Product Management Intern - Insurance",
+   "location": "Alpharetta, GA",
+   "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Product-Management-Intern--Insurance_R118879",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-11-03T01:17:05.465Z",
+   "postedAt": "2026-11-02T23:17:00.000Z"
   },
   {
    "company": "ParetoHealth",
@@ -1878,16 +1869,6 @@
    "postedAt": "2026-10-07T22:29:29.000Z"
   },
   {
-   "company": "impact.com",
-   "title": "Associate Product Manager - Contracting/Action Processing",
-   "location": "Seattle, WA; Santa Barbara, CA",
-   "url": "https://job-boards.greenhouse.io/impact/jobs/8871230002",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-10-06T23:28:01.911Z",
-   "postedAt": "2026-10-06T22:06:42.000Z"
-  },
-  {
    "company": "Rhoda AI",
    "title": "Associate Engineering Product Manager-Robot Data Systems",
    "location": "Mountain View, CA",
@@ -2116,26 +2097,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-09-30T00:37:26.593Z",
    "postedAt": "2026-09-29T22:17:17.000Z"
-  },
-  {
-   "company": "Epic Games",
-   "title": "Product Management Intern",
-   "location": "Cary, NC",
-   "url": "https://epicgames.com/careers/jobs/6161289004?gh_jid=6161289004",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-30T00:37:26.593Z",
-   "postedAt": "2026-09-29T22:27:49.000Z"
-  },
-  {
-   "company": "Epic Games",
-   "title": "Product Management Intern",
-   "location": "Cary,North Carolina,United States",
-   "url": "https://epicgames.com/careers/jobs/6161289004?gh_jid=6161289004",
-   "kind": "intern",
-   "source": "Company board",
-   "firstSeen": "2026-09-29T21:23:10.512Z",
-   "postedAt": "2026-09-29T13:22:52-04:00"
   },
   {
    "company": "W.R. Berkley",
@@ -2459,16 +2420,6 @@
   },
   {
    "company": "ID.me",
-   "title": "Associate Product Manager New Grad",
-   "location": "McLean, VA; Mountain View, CA",
-   "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986694003",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-09-08T17:32:16.896Z",
-   "postedAt": "2026-09-08T14:10:24.000Z"
-  },
-  {
-   "company": "ID.me",
    "title": "Product Intern",
    "location": "Mountain View, CA",
    "url": "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7986695003",
@@ -2715,16 +2666,6 @@
    "kind": "intern",
    "source": "Simplify Internships",
    "firstSeen": "2026-09-01T19:42:05.568Z",
-   "postedAt": "2026-09-01T00:00:00.000Z"
-  },
-  {
-   "company": "Travelers",
-   "title": "Product Management Intern - Pmdp",
-   "location": "Hartford, CT",
-   "url": "https://travelers.wd5.myworkdayjobs.com/External/job/CT---Hartford/Product-Management-Development-Program--PMDP--Intern_R-52317",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-01T07:03:45.869Z",
    "postedAt": "2026-09-01T00:00:00.000Z"
   },
   {
