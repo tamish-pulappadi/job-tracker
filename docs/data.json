@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T03:23:01.978Z",
+ "generatedAt": "2026-12-01T21:43:12.860Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -49,16 +49,6 @@
    "postedAt": "2026-11-16T00:00:00.000Z"
   },
   {
-   "company": "ASML",
-   "title": "Optical Imaging Product Engineer Intern",
-   "location": "San Jose, CA",
-   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Optical-Imaging-Product-Engineer_J-00355188",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-28T02:24:32.406Z",
-   "postedAt": "2026-11-17T00:00:00.000Z"
-  },
-  {
    "company": "CrowdStrike",
    "title": "Product Engineer Intern - Falcon Guardian",
    "location": "Redmond, WA; Sunnyvale, CA",
@@ -77,16 +67,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-11-28T02:24:32.406Z",
    "postedAt": "2026-11-24T00:00:00.000Z"
-  },
-  {
-   "company": "Generac",
-   "title": "Associate Product Manager",
-   "location": "Sussex, WI",
-   "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Sussex-WI---USA/Associate-Product-Manager_JR18376",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-11-28T02:24:32.406Z",
-   "postedAt": "2026-11-19T00:00:00.000Z"
   },
   {
    "company": "Great American Insurance Company",
@@ -167,16 +147,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-28T02:24:32.406Z",
    "postedAt": "2026-11-18T00:00:00.000Z"
-  },
-  {
-   "company": "State Street",
-   "title": "Product Internship - Data Intelligence",
-   "location": "Cambridge, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Cambridge-Massachusetts/State-Street-Product-Team---Data-Intelligence---2027-Summer-Internship_R-801340",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-28T02:24:32.406Z",
-   "postedAt": "2026-11-20T00:00:00.000Z"
   },
   {
    "company": "State Street",
@@ -1239,26 +1209,6 @@
    "postedAt": "2026-10-30T00:00:00.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "Product Manager Project Intern - Global Monetization Product and Technology",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7701486873210390837",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-31T01:51:06.760Z",
-   "postedAt": "2026-10-30T22:43:01.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Intern - Global Monetization Product and Technology",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7701480558070597893",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-31T01:51:06.760Z",
-   "postedAt": "2026-10-30T22:43:01.000Z"
-  },
-  {
    "company": "HP Inc.",
    "title": "Product Management Intern",
    "location": "Spring, TX",
@@ -1389,16 +1339,6 @@
    "postedAt": "2026-09-09T00:00:00.000Z"
   },
   {
-   "company": "Micron Technology",
-   "title": "CMBU Product Management Intern",
-   "location": "San Jose, CA",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-27T22:56:05.470Z",
-   "postedAt": "2026-10-27T00:00:00.000Z"
-  },
-  {
    "company": "Axos Bank",
    "title": "Product Intern",
    "location": "LA; San Diego, CA",
@@ -1489,16 +1429,6 @@
    "postedAt": "2026-09-16T14:19:27.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "Product Management Project Intern",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7583141608302987525",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-23T10:01:14.518Z",
-   "postedAt": "2026-06-15T06:12:27.000Z"
-  },
-  {
    "company": "Alto-Shaam",
    "title": "Associate Product Manager",
    "location": "Menomonee Falls, WI",
@@ -1567,16 +1497,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-10-22T04:37:11.438Z",
    "postedAt": "2026-10-22T01:46:59.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product-Led-Growth Product Manager Project Intern",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7655421207605889333",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-22T04:37:11.438Z",
-   "postedAt": "2026-10-22T01:22:28.000Z"
   },
   {
    "company": "John Deere",
@@ -1657,16 +1577,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-10-19T23:04:48.544Z",
    "postedAt": "2026-10-19T00:00:00.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Video Moderation & Platform Responsibility Product Manager Project Intern - Platform Responsibility - Feed Safety",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7697105572165519621",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-17T04:19:46.823Z",
-   "postedAt": "2026-10-17T01:36:10.000Z"
   },
   {
    "company": "Applied Materials",
@@ -1867,16 +1777,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-10-08T01:18:36.940Z",
    "postedAt": "2026-10-07T22:29:29.000Z"
-  },
-  {
-   "company": "Rhoda AI",
-   "title": "Associate Engineering Product Manager-Robot Data Systems",
-   "location": "Mountain View, CA",
-   "url": "https://jobs.ashbyhq.com/rhoda-ai/8646ec23-1900-409b-8d09-81d7e41fb5d7/application?embed=true",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-10-06T23:28:01.911Z",
-   "postedAt": "2026-10-06T22:31:19.000Z"
   },
   {
    "company": "Allegion",
@@ -2379,16 +2279,6 @@
    "postedAt": "2026-09-09T22:11:10.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "Product Manager Intern",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7649673091993454853",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-09T10:07:24.946Z",
-   "postedAt": "2026-09-09T06:20:19.000Z"
-  },
-  {
    "company": "Coinbase",
    "title": "Associate Product Manager Intern - Multiple Teams",
    "location": "SF",
@@ -2530,36 +2420,6 @@
   },
   {
    "company": "TikTok",
-   "title": "Product Manager Project Intern - Ads Interface and Platform",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7634027348048709941",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-03T19:50:30.822Z",
-   "postedAt": "2026-04-30T06:09:58.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Shop Ads Creative Project Intern - Ads Interface and Platform - 2026 Start - BS/MS",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7644986569989032197",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-03T19:50:30.822Z",
-   "postedAt": "2026-06-15T06:11:35.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Vertical Search Ads Mandarin Speaking Project intern - Content and Service Ads - 2026 Start - BS/MS",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7655410730217048373",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-03T19:50:30.822Z",
-   "postedAt": "2026-07-02T01:36:57.000Z"
-  },
-  {
-   "company": "TikTok",
    "title": "AI Product Manager Intern - Tiktok LIVE-Ecosystem Governance",
    "location": "San Jose, CA",
    "url": "https://lifeattiktok.com/search/7598849238706735365",
@@ -2567,16 +2427,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-09-03T19:50:30.822Z",
    "postedAt": "2026-06-15T06:11:51.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Project Intern - GMPT Sales and Operations Management Platform",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7620569902743406901",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-03T19:50:30.822Z",
-   "postedAt": "2026-10-22T01:17:23.000Z"
   },
   {
    "company": "Allied Solutions",
@@ -3157,6 +3007,16 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-08-04T11:38:57.247Z",
    "postedAt": "2026-08-04T09:20:12.000Z"
+  },
+  {
+   "company": "Microsoft",
+   "title": "Full-Stack Product Engineer Intern - Web + Services",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-08-04T06:40:33.839Z",
+   "postedAt": "2026-08-04T06:09:43.000Z"
   },
   {
    "company": "SynQor",
