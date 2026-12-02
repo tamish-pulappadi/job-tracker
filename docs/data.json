@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T21:43:12.860Z",
+ "generatedAt": "2026-12-02T17:01:36.746Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,76 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Adobe",
+   "title": "Product Manager Intern - Adobe.com - AI Acquisition Growth",
+   "location": "SF; San Jose, CA",
+   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-02T17:01:36.746Z",
+   "postedAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+   "company": "Citi",
+   "title": "Product Manager - Responsible AI",
+   "location": "Irving, TX",
+   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Product-Manager--Responsible-AI_261011134",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-02T17:01:36.746Z",
+   "postedAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+   "company": "Lennox International",
+   "title": "Product Management Intern",
+   "location": "Richardson, TX",
+   "url": "https://uscareers-lennox.icims.com/jobs/59838/job?mobile=true&needsRedirect=false",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-02T17:01:36.746Z",
+   "postedAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+   "company": "Podium",
+   "title": "Product Intern",
+   "location": "Lehi, UT",
+   "url": "https://job-boards.greenhouse.io/podium81/jobs/8395930",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-02T17:01:36.746Z",
+   "postedAt": "2026-12-01T21:25:45.000Z"
+  },
+  {
+   "company": "Trimble",
+   "title": "Product Management Intern",
+   "location": "Westminster, CO",
+   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-02T17:01:36.746Z",
+   "postedAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+   "company": "United Educators",
+   "title": "Product Management Intern",
+   "location": "Bethesda, MD",
+   "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-02T17:01:36.746Z",
+   "postedAt": "2026-12-01T21:17:43.000Z"
+  },
+  {
+   "company": "Veradigm",
+   "title": "Product Management Intern",
+   "location": "Raleigh, NC",
+   "url": "https://veradigm.wd12.myworkdayjobs.com/VR/job/Raleigh-NC/Product-Management-Intern---Payerpath_JR11252",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-02T17:01:36.746Z",
+   "postedAt": "2026-12-01T00:00:00.000Z"
+  },
   {
    "company": "Enterprise Holdings",
    "title": "Product Management Intern",
@@ -67,6 +137,16 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-11-28T02:24:32.406Z",
    "postedAt": "2026-11-24T00:00:00.000Z"
+  },
+  {
+   "company": "Generac",
+   "title": "Associate Product Manager",
+   "location": "Sussex, WI",
+   "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Sussex-WI---USA/Associate-Product-Manager_JR18376",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-11-28T02:24:32.406Z",
+   "postedAt": "2026-11-19T00:00:00.000Z"
   },
   {
    "company": "Great American Insurance Company",
@@ -467,26 +547,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-20T08:29:45.909Z",
    "postedAt": "2026-11-20T07:42:55.000Z"
-  },
-  {
-   "company": "Lucid",
-   "title": "Product Management Intern",
-   "location": "Raleigh, NC",
-   "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239818004",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-19T02:08:27.204Z",
-   "postedAt": "2026-11-18T23:36:36.000Z"
-  },
-  {
-   "company": "Lucid",
-   "title": "Product Management Intern",
-   "location": "Salt Lake City, UT",
-   "url": "https://job-boards.greenhouse.io/lucidsoftware/jobs/6239814004",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-19T02:08:27.204Z",
-   "postedAt": "2026-11-18T23:36:38.000Z"
   },
   {
    "company": "Pyrotek",
@@ -1269,16 +1329,6 @@
    "postedAt": "2026-10-29T22:44:48.000Z"
   },
   {
-   "company": "Signify",
-   "title": "Product Management Intern",
-   "location": "Peachtree City, GA",
-   "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Peachtree-City/Product-Management-Intern--Cooper-Lighting-Solutions---Spring-2027_366870",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-30T00:56:49.777Z",
-   "postedAt": "2026-10-29T00:00:00.000Z"
-  },
-  {
    "company": "OneEthos",
    "title": "Product Management Intern",
    "location": "Remote in USA",
@@ -1507,16 +1557,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-10-22T00:05:47.195Z",
    "postedAt": "2026-10-21T22:23:31.000Z"
-  },
-  {
-   "company": "Brain Co.",
-   "title": "AI Product Engineer New Grad",
-   "location": "SF",
-   "url": "https://jobs.ashbyhq.com/brainco/c1788246-305f-4e4f-8b03-8444c76a466e/application?embed=true",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-10-21T02:00:12.946Z",
-   "postedAt": "2026-10-21T01:09:19.000Z"
   },
   {
    "company": "GoFundMe",
@@ -1777,6 +1817,16 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-10-08T01:18:36.940Z",
    "postedAt": "2026-10-07T22:29:29.000Z"
+  },
+  {
+   "company": "impact.com",
+   "title": "Associate Product Manager - Contracting/Action Processing",
+   "location": "Seattle, WA; Santa Barbara, CA",
+   "url": "https://job-boards.greenhouse.io/impact/jobs/8871230002",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-10-06T23:28:01.911Z",
+   "postedAt": "2026-10-06T22:06:42.000Z"
   },
   {
    "company": "Allegion",
@@ -2399,16 +2449,6 @@
    "postedAt": "2026-09-03T00:00:00.000Z"
   },
   {
-   "company": "Emerson Electric",
-   "title": "Product Engineer Intern",
-   "location": "Round Rock, TX",
-   "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26009194",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-04T04:26:55.257Z",
-   "postedAt": "2026-09-04T01:18:35.000Z"
-  },
-  {
    "company": "MJH Life Sciences",
    "title": "Associate Product Engineer",
    "location": "Remote in USA",
@@ -2496,16 +2536,6 @@
    "kind": "intern",
    "source": "Simplify Internships",
    "firstSeen": "2026-09-02T08:56:17.735Z",
-   "postedAt": "2026-09-01T00:00:00.000Z"
-  },
-  {
-   "company": "NJM Insurance Group",
-   "title": "Insurance Product Management Analyst Intern 3",
-   "location": "Trenton, NJ",
-   "url": "https://njm.wd1.myworkdayjobs.com/njm/job/NJM---Trenton/Insurance-Product-Management-Analyst-Intern-3_R2008190",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-02T04:27:43.070Z",
    "postedAt": "2026-09-01T00:00:00.000Z"
   },
   {
