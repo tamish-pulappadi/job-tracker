@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T09:50:51.522Z",
+ "generatedAt": "2026-12-04T18:33:46.424Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -2519,16 +2519,6 @@
    "postedAt": "2026-08-22T14:06:23.000Z"
   },
   {
-   "company": "Springs Window Fashions",
-   "title": "Product Management Dashboard Analytics Intern",
-   "location": "Middleton, WI",
-   "url": "https://careers-springswindowfashions.icims.com/jobs/12882/job?mobile=true&needsRedirect=false",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-22T14:37:44.670Z",
-   "postedAt": "2026-08-22T14:06:22.000Z"
-  },
-  {
    "company": "Analog Devices",
    "title": "Product Engineer - Product Development",
    "location": "Wilmington, MA; Durham, NC",
@@ -2727,16 +2717,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-07-27T17:46:09.090Z",
    "postedAt": "2026-06-13T09:41:59.000Z"
-  },
-  {
-   "company": "Hubs.is",
-   "title": "Product Intern",
-   "location": "Remote in USA",
-   "url": "https://jobs.ashbyhq.com/hubs.is/00dc1010-f699-4f43-822b-fdfa57a0da8a/application?embed=true",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-07-27T17:46:09.090Z",
-   "postedAt": "2026-07-21T01:15:45.000Z"
   },
   {
    "company": "Micron Technology",
