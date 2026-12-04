@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T18:47:43.764Z",
+ "generatedAt": "2026-12-04T09:50:51.522Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,46 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Elevance Health",
+   "title": "Behavioral Health Product Management Intern",
+   "location": "Atlanta, GA",
+   "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-04T09:50:51.522Z",
+   "postedAt": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "company": "Grasshopper Bank",
+   "title": "Product Manager - Business Banking and Lending",
+   "location": "Remote in USA; NYC",
+   "url": "https://grasshopper.pinpointhq.com/en/postings/f54d39f7-12e5-4d92-9600-509e5adc8f5c?ats=pinpointhq",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-04T09:50:51.522Z",
+   "postedAt": "2026-12-03T19:55:11.000Z"
+  },
+  {
+   "company": "Honeywell",
+   "title": "Product Management Intern",
+   "location": "Richardson, TX",
+   "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/160518",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-04T09:50:51.522Z",
+   "postedAt": "2026-12-03T23:20:00.000Z"
+  },
+  {
+   "company": "Lennox International",
+   "title": "Product Management Intern",
+   "location": "Columbia, SC",
+   "url": "https://uscareers-lennox.icims.com/jobs/59840/job?mobile=true&needsRedirect=false",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-04T09:50:51.522Z",
+   "postedAt": "2026-12-03T00:00:00.000Z"
+  },
   {
    "company": "Arch Capital Group",
    "title": "Digital Product Management Intern",
@@ -27,26 +67,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-03T18:47:43.764Z",
    "postedAt": "2026-12-02T00:00:00.000Z"
-  },
-  {
-   "company": "Adobe",
-   "title": "Product Manager Intern - Adobe.com - AI Acquisition Growth",
-   "location": "SF; San Jose, CA",
-   "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Product-Manager--Adobecom--AI-Acquisition-Growth-_R173408",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-02T17:01:36.746Z",
-   "postedAt": "2026-12-01T00:00:00.000Z"
-  },
-  {
-   "company": "Citi",
-   "title": "Product Manager - Responsible AI",
-   "location": "Irving, TX",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Product-Manager--Responsible-AI_261011134",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-12-02T17:01:36.746Z",
-   "postedAt": "2026-12-01T00:00:00.000Z"
   },
   {
    "company": "Lennox International",
@@ -227,26 +247,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-28T02:24:32.406Z",
    "postedAt": "2026-11-02T00:00:00.000Z"
-  },
-  {
-   "company": "State Street",
-   "title": "Data Engineering & Product Intern",
-   "location": "Boston, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801274",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-28T02:24:32.406Z",
-   "postedAt": "2026-11-18T00:00:00.000Z"
-  },
-  {
-   "company": "State Street",
-   "title": "Data Engineering & Product Intern",
-   "location": "Quincy, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Data-Engineering---Product--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-801276",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-28T02:24:32.406Z",
-   "postedAt": "2026-11-18T00:00:00.000Z"
   },
   {
    "company": "OpenSesame",
@@ -577,16 +577,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-11-18T03:45:26.340Z",
    "postedAt": "2026-11-17T23:06:41.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Logistics Product Manager Graduate - Supply Chain and Logistics",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7704910847553931573",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-11-18T03:45:26.340Z",
-   "postedAt": "2026-11-18T02:11:13.000Z"
   },
   {
    "company": "Uber",
@@ -1039,16 +1029,6 @@
    "postedAt": "2026-11-06T03:27:48.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "GEO Content Product Manager Intern",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7696000178264361269",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-07T08:43:12.273Z",
-   "postedAt": "2026-11-07T02:15:14.000Z"
-  },
-  {
    "company": "Docusign",
    "title": "Product Manager Intern",
    "location": "SF",
@@ -1077,16 +1057,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-07T02:06:28.055Z",
    "postedAt": "2026-11-06T23:41:41.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "POI Content Product Manager Intern",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7696000179569854725",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-06T17:38:14.134Z",
-   "postedAt": "2026-11-06T10:34:54.000Z"
   },
   {
    "company": "ABB",
@@ -1187,16 +1157,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-02T18:38:16.741Z",
    "postedAt": "2026-11-02T13:14:28.000Z"
-  },
-  {
-   "company": "Intercontinental Exchange",
-   "title": "Product Management Intern",
-   "location": "Atlanta, GA",
-   "url": "https://ice.jibeapply.com/jobs/14065?icims=1",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-31T07:47:26.083Z",
-   "postedAt": "2026-10-23T20:09:00.000Z"
   },
   {
    "company": "MANN+HUMMEL",
@@ -1677,16 +1637,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-10-09T23:14:42.554Z",
    "postedAt": "2026-10-09T22:13:33.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Creative Product Manager Intern - Multiple Teams",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7693732178706974981",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-09T23:14:42.554Z",
-   "postedAt": "2026-10-09T22:16:42.000Z"
   },
   {
    "company": "CWILL",
@@ -2219,16 +2169,6 @@
    "postedAt": "2026-09-09T22:11:10.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "Product Manager Intern",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7649673091993454853",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-09T10:07:24.946Z",
-   "postedAt": "2026-09-09T06:20:19.000Z"
-  },
-  {
    "company": "Coinbase",
    "title": "Associate Product Manager Intern - Multiple Teams",
    "location": "SF",
@@ -2349,16 +2289,6 @@
    "postedAt": "2026-05-11T14:08:06.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "AI Product Manager Intern - Tiktok LIVE-Ecosystem Governance",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7598849238706735365",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-03T19:50:30.822Z",
-   "postedAt": "2026-06-15T06:11:51.000Z"
-  },
-  {
    "company": "Allied Solutions",
    "title": "Product Management Intern - Risk Management",
    "location": "St Paul, MN",
@@ -2407,16 +2337,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-09-03T09:11:25.581Z",
    "postedAt": "2026-09-03T02:05:19.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "AI Governance Strategy Product Manager Intern - Platform Trust and Ecosystem",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7677493272788683013",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-03T09:11:25.581Z",
-   "postedAt": "2026-09-03T02:13:59.000Z"
   },
   {
    "company": "Clearwater Analytics",
@@ -2489,16 +2409,6 @@
    "postedAt": "2026-08-31T05:25:10.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "AI Product Manager Graduate - Product Social",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7675616322118584629",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-08-29T04:08:43.194Z",
-   "postedAt": "2026-08-29T00:30:47.000Z"
-  },
-  {
    "company": "Hewlett Packard Enterprise",
    "title": "Product Management Graduate - Master's/MBA",
    "location": "Andover, MA; Bloomington, MN; San Jose, CA; Spring, TX; Durham, NC; Westford, MA; Chippewa Falls, WI; Fort Collins, CO; Sunnyvale, CA; Roseville, CA",
@@ -2569,16 +2479,6 @@
    "postedAt": "2026-08-25T00:00:00.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "Product Manager Intern - Pgc",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7673365923163638069",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-25T01:15:18.830Z",
-   "postedAt": "2026-08-24T23:37:36.000Z"
-  },
-  {
    "company": "BNY",
    "title": "Product Management Intern - Product Management",
    "location": "NYC",
@@ -2629,26 +2529,6 @@
    "postedAt": "2026-08-22T14:06:22.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "AI Product Manager Intern - Product Social",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7675616554318596357",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-22T02:20:18.205Z",
-   "postedAt": "2026-08-22T01:19:23.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Intern - Content and Service Ads",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7676283436713593093",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-22T02:20:18.205Z",
-   "postedAt": "2026-08-22T01:19:22.000Z"
-  },
-  {
    "company": "Analog Devices",
    "title": "Product Engineer - Product Development",
    "location": "Wilmington, MA; Durham, NC",
@@ -2657,96 +2537,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-08-21T22:43:05.594Z",
    "postedAt": "2026-08-21T00:00:00.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Graduate - Scaled Growth",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7675439423287314693",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-08-19T02:16:42.884Z",
-   "postedAt": "2026-08-19T01:14:50.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Intern - Content and Services",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7673337777708550405",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-14T10:30:54.806Z",
-   "postedAt": "2026-08-14T09:10:08.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Intern - Scaled Growth",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7673559305519794437",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-14T10:30:54.806Z",
-   "postedAt": "2026-08-14T09:10:06.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Graduate - Ads Interface Platform - 2027 Start",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7673198824630077701",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-08-14T05:02:35.156Z",
-   "postedAt": "2026-08-14T03:57:21.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Graduate - Sales and Operations Management Platform",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7673331530758228229",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-08-14T05:02:35.156Z",
-   "postedAt": "2026-08-14T03:57:21.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Graduate - Ads Interface Platform",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7673194618236078341",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-08-14T05:02:35.156Z",
-   "postedAt": "2026-08-14T03:57:22.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Graduate - Signal and Identity Product",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7673330687380490501",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-08-14T05:02:35.156Z",
-   "postedAt": "2026-08-14T03:57:22.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Creative Product Manager Graduate - Creative and Brand Innovation",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7673256057754290437",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-08-13T03:14:08.439Z",
-   "postedAt": "2026-08-13T01:08:58.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "AI Product Manager Graduate - Content Ecosystem",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667472978298767621",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-08-12T22:58:20.660Z",
-   "postedAt": "2026-08-12T22:08:44.000Z"
   },
   {
    "company": "Vertiv",
@@ -2779,46 +2569,6 @@
    "postedAt": "2026-08-12T20:17:59.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "Product Manager Intern - Signal and Identity Product",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7672554809555192117",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-12T15:39:34.850Z",
-   "postedAt": "2026-08-12T14:35:09.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Intern - Ads Interface and Platform",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7672562486917286149",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-12T15:39:34.850Z",
-   "postedAt": "2026-08-12T14:32:02.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Intern - Ads Interface and Platform",
-   "location": "Seattle, WA",
-   "url": "https://lifeattiktok.com/search/7672569081632229685",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-12T15:39:34.850Z",
-   "postedAt": "2026-08-12T14:32:02.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Intern - Commerce Ads",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7672557943224961333",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-12T15:39:34.850Z",
-   "postedAt": "2026-08-12T14:32:03.000Z"
-  },
-  {
    "company": "Red Ventures",
    "title": "Associate Product Manager - AI",
    "location": "Charlotte, NC",
@@ -2827,16 +2577,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-08-11T23:00:51.981Z",
    "postedAt": "2026-08-11T22:17:45.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "AI Safety Evaluation & Governance Product Manager Intern - Multiple Teams",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670529537944766773",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-11T09:43:29.406Z",
-   "postedAt": "2026-08-11T09:14:17.000Z"
   },
   {
    "company": "LPL Financial Holdings",
@@ -2869,16 +2609,6 @@
    "postedAt": "2026-08-10T00:00:00.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "AI Agent Product Manager Intern - Product Infrastructure-Customer Service Platform",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670010726514493749",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-08T06:00:41.238Z",
-   "postedAt": "2026-08-07T22:19:25.000Z"
-  },
-  {
    "company": "Solace Health",
    "title": "Associate Product Engineer",
    "location": "Redwood City, CA",
@@ -2899,16 +2629,6 @@
    "postedAt": "2026-08-06T22:17:40.000Z"
   },
   {
-   "company": "TikTok",
-   "title": "Strategy Product Manager Intern - Platform Responsibility",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7670420287191517493",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-06T03:58:47.370Z",
-   "postedAt": "2026-08-06T01:18:23.000Z"
-  },
-  {
    "company": "American Express",
    "title": "Product Management Intern - Global Merchant & Network Services",
    "location": "NYC",
@@ -2917,16 +2637,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-08-05T23:18:07.770Z",
    "postedAt": "2026-08-05T22:15:36.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Recommendation Product Manager Intern - Content Ecosystem",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7667874197682899205",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-04T11:38:57.247Z",
-   "postedAt": "2026-08-04T09:20:12.000Z"
   },
   {
    "company": "Microsoft",
