@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T01:21:04.977Z",
+ "generatedAt": "2026-12-05T09:24:21.801Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=340"
  ],
  "jobs": [
   {
@@ -1129,16 +1129,6 @@
    "postedAt": "2026-11-07T02:15:14.000Z"
   },
   {
-   "company": "Docusign",
-   "title": "Product Manager Intern",
-   "location": "SF",
-   "url": "https://careers.docusign.com/jobs/30625?icims=1&lang=en-us",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-07T02:06:28.055Z",
-   "postedAt": "2026-11-06T18:30:00.000Z"
-  },
-  {
    "company": "Hewlett Packard Enterprise",
    "title": "Campus Switching Product Manager New Grad",
    "location": "San Jose, CA; Roseville, CA",
@@ -1247,16 +1237,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-03T01:17:05.465Z",
    "postedAt": "2026-11-02T00:00:00.000Z"
-  },
-  {
-   "company": "LexisNexis Risk Solutions",
-   "title": "Product Management Intern - Insurance",
-   "location": "Alpharetta, GA",
-   "url": "https://relx.wd3.myworkdayjobs.com/en-US/RiskSolutions/job/Alpharetta-GA-Alderman/Product-Management-Intern--Insurance_R118879",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-03T01:17:05.465Z",
-   "postedAt": "2026-11-02T23:17:00.000Z"
   },
   {
    "company": "ParetoHealth",
