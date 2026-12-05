@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-05T09:24:21.801Z",
+ "generatedAt": "2026-12-05T18:16:36.333Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=340"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=20"
  ],
  "jobs": [
   {
@@ -1077,16 +1077,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-10T11:45:53.366Z",
    "postedAt": "2026-09-08T04:00:00.000Z"
-  },
-  {
-   "company": "DreamWorks Animation",
-   "title": "Streaming Platforms – Product Management Intern",
-   "location": "NYC",
-   "url": "https://jobs.smartrecruiters.com/NBCUniversal3/744000160661249",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-10T03:31:35.997Z",
-   "postedAt": "2026-11-09T16:16:07.000Z"
   },
   {
    "company": "NVIDIA",
