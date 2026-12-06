@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-06T16:44:23.220Z",
+ "generatedAt": "2026-12-06T22:57:18.511Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=60"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
   {
@@ -227,16 +227,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-02T17:01:36.746Z",
    "postedAt": "2026-12-01T00:00:00.000Z"
-  },
-  {
-   "company": "United Educators",
-   "title": "Product Management Intern",
-   "location": "Bethesda, MD",
-   "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-02T17:01:36.746Z",
-   "postedAt": "2026-12-01T21:17:43.000Z"
   },
   {
    "company": "Veradigm",
@@ -1037,16 +1027,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-11-11T05:35:27.628Z",
    "postedAt": "2026-11-10T23:45:56.000Z"
-  },
-  {
-   "company": "Rambus",
-   "title": "Product Engineer Intern",
-   "location": "San Jose, CA",
-   "url": "https://careers-rambus.icims.com/jobs/23119/job?mobile=true&needsRedirect=false",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-11T05:35:27.628Z",
-   "postedAt": "2026-11-10T00:00:00.000Z"
   },
   {
    "company": "Altice USA",
