@@ -1,13 +1,53 @@
 {
- "generatedAt": "2026-12-06T07:55:38.307Z",
+ "generatedAt": "2026-12-06T16:44:23.220Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=60"
  ],
  "jobs": [
+  {
+   "company": "Colgate-Palmolive",
+   "title": "Digital Product Management Intern",
+   "location": "Overland Park, KS",
+   "url": "https://jobs.colgate.com/job/Overland-Park-Digital-Product-Management-Intern-KS-66062/1433024300/?ats=successfactors",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-06T16:44:23.220Z",
+   "postedAt": "2026-09-23T22:09:32.000Z"
+  },
+  {
+   "company": "Skyworks",
+   "title": "Product Management Intern",
+   "location": "United States",
+   "url": "https://careers.skyworksinc.com/job/Greensboro-Product-Management-Intern-NC-27409/1444620700/?ats=successfactors",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-06T16:44:23.220Z",
+   "postedAt": "2026-10-28T22:28:17.000Z"
+  },
+  {
+   "company": "Skyworks",
+   "title": "Product Engineering Co-op",
+   "location": "Cedar Rapids, IA",
+   "url": "https://careers.skyworksinc.com/job/Cedar-Rapids-Product-Engineering-SummerFall-Co-Op-(Jun-Dec-2027)-IA-52411/1436821600/?ats=successfactors",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-06T16:44:23.220Z",
+   "postedAt": "2026-10-05T22:12:04.000Z"
+  },
+  {
+   "company": "TE Connectivity",
+   "title": "Product Management Intern",
+   "location": "Middletown, PA",
+   "url": "https://careers.te.com/job/Middletown-Product-Management-Intern-PA-_/1455657400/?ats=successfactors",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-06T16:44:23.220Z",
+   "postedAt": "2026-12-03T23:19:03.000Z"
+  },
   {
    "company": "Empower",
    "title": "Product Manager - Mobile Digital Experience & Integration",
@@ -2189,16 +2229,6 @@
    "postedAt": "2026-09-14T00:00:00.000Z"
   },
   {
-   "company": "Oshkosh",
-   "title": "Product Management Intern",
-   "location": "Hagerstown, MD",
-   "url": "https://oshkoshcorporation.wd5.myworkdayjobs.com/Oshkosh/job/Hagerstown-Maryland-United-States/Product-Management-Intern_R49414",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-14T20:41:41.722Z",
-   "postedAt": "2026-09-14T00:00:00.000Z"
-  },
-  {
    "company": "Acuity",
    "title": "AI Product Management Specialist - Business Analyst",
    "location": "Atlanta, GA",
@@ -2456,16 +2486,6 @@
    "kind": "intern",
    "source": "Simplify Internships",
    "firstSeen": "2026-09-02T08:56:17.735Z",
-   "postedAt": "2026-09-01T00:00:00.000Z"
-  },
-  {
-   "company": "Tencent",
-   "title": "Communications Platform as a Service Product Management Intern",
-   "location": "Palo Alto, CA",
-   "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/US-California-Palo-Alto/Tencent-Cloud-CPaaS-Product-Management-Intern_R108019",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-01T19:42:05.568Z",
    "postedAt": "2026-09-01T00:00:00.000Z"
   },
   {
