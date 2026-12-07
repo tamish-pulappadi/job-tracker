@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T03:59:21.666Z",
+ "generatedAt": "2026-12-07T14:50:47.676Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,16 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Microsoft",
+   "title": "Product Manager",
+   "location": "Redmond, WA",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027389",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-07T14:50:47.676Z",
+   "postedAt": "2026-12-07T10:16:50.000Z"
+  },
   {
    "company": "Colgate-Palmolive",
    "title": "Digital Product Management Intern",
