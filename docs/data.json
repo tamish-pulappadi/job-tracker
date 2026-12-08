@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T03:53:40.208Z",
+ "generatedAt": "2026-12-08T15:01:55.447Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -2957,16 +2957,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-08-05T23:18:07.770Z",
    "postedAt": "2026-08-05T22:15:36.000Z"
-  },
-  {
-   "company": "Microsoft",
-   "title": "Full-Stack Product Engineer Intern - Web + Services",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393556922922",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-04T06:40:33.839Z",
-   "postedAt": "2026-08-04T06:09:43.000Z"
   },
   {
    "company": "SynQor",
