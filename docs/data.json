@@ -1,13 +1,43 @@
 {
- "generatedAt": "2026-12-08T15:01:55.447Z",
+ "generatedAt": "2026-12-09T01:16:42.930Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
-  "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0",
+  "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs"
  ],
  "jobs": [
+  {
+   "company": "FieldPulse",
+   "title": "AI Product Manager Intern",
+   "location": "Dallas, TX",
+   "url": "https://ats.rippling.com/fieldpulse/jobs/687b0e5c-fa21-41e4-bc28-a61d801329f3",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-09T01:16:42.930Z",
+   "postedAt": "2026-12-08T23:58:40.000Z"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Product Management MBA Intern - Gaming - Content Creation And PC AI",
+   "location": "Canada; Santa Clara, CA; United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2029334",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-09T01:16:42.930Z",
+   "postedAt": "2026-12-08T00:00:00.000Z"
+  },
+  {
+   "company": "RAVE Aerospace",
+   "title": "Product Management Intern",
+   "location": "Brea, CA",
+   "url": "https://apply.workable.com/raveaerospace/j/3DB5554B06/apply",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-09T01:16:42.930Z",
+   "postedAt": "2026-12-08T21:37:03.000Z"
+  },
   {
    "company": "CoStar Group",
    "title": "Product Intern",
@@ -267,16 +297,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-03T18:47:43.764Z",
    "postedAt": "2026-12-02T00:00:00.000Z"
-  },
-  {
-   "company": "Citi",
-   "title": "Product Manager - Responsible AI",
-   "location": "Irving, TX",
-   "url": "https://citi.wd5.myworkdayjobs.com/2/job/Irving-Texas-United-States/Product-Manager--Responsible-AI_261011134",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-12-02T17:01:36.746Z",
-   "postedAt": "2026-12-01T00:00:00.000Z"
   },
   {
    "company": "Lennox International",
@@ -2017,6 +2037,16 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-09-30T00:37:26.593Z",
    "postedAt": "2026-09-29T22:17:17.000Z"
+  },
+  {
+   "company": "Altice USA",
+   "title": "Mobile Device Product Management Intern",
+   "location": "Bethpage, NY",
+   "url": "https://www.optimumcareers.com/job/Bethpage-Intern-Mobile-Device-Product-Management-NY-11714/1434760800/?ats=successfactors",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-09-29T21:23:10.512Z",
+   "postedAt": "2026-09-29T14:20:05.000Z"
   },
   {
    "company": "W.R. Berkley",
