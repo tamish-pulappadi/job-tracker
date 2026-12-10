@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T13:05:15.688Z",
+ "generatedAt": "2026-12-10T04:05:21.225Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,46 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Businessolver",
+   "title": "Product Manager Intern - Accounting Majors",
+   "location": "Remote in USA",
+   "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-10T04:05:21.225Z",
+   "postedAt": "2026-12-09T18:22:41.000Z"
+  },
+  {
+   "company": "Constellation Brands",
+   "title": "Sales Enablement Product Management Intern",
+   "location": "Rochester, NY; Chicago, IL; San Antonio, TX",
+   "url": "https://cbrands.wd5.myworkdayjobs.com/en-US/CBI_External_Careers/job/Rochester-New-York/Intern--Sales-Enablement-Product-Management_R-41858",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-10T04:05:21.225Z",
+   "postedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "company": "Sallie Mae",
+   "title": "College Intern - Product Management - Student Lending",
+   "location": "Newark, DE",
+   "url": "https://sallie-mae.wd5.myworkdayjobs.com/Careers/job/Newark-DE/College-Intern---Product-Management-Student-Lending_R26_000743",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-10T04:05:21.225Z",
+   "postedAt": "2026-12-09T00:00:00.000Z"
+  },
+  {
+   "company": "Smartsheet",
+   "title": "Product Management Intern - Vsactual Team",
+   "location": "Bellevue, WA",
+   "url": "https://job-boards.greenhouse.io/smartsheetur/jobs/8471315",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-10T04:05:21.225Z",
+   "postedAt": "2026-12-09T23:48:47.000Z"
+  },
   {
    "company": "FieldPulse",
    "title": "AI Product Manager Intern",
@@ -349,26 +389,6 @@
    "postedAt": "2026-11-16T00:00:00.000Z"
   },
   {
-   "company": "CrowdStrike",
-   "title": "Product Engineer Intern - Falcon Guardian",
-   "location": "Redmond, WA; Sunnyvale, CA",
-   "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Product-Engineering-Intern---Falcon-Guardian_R30622",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-28T02:24:32.406Z",
-   "postedAt": "2026-11-24T00:00:00.000Z"
-  },
-  {
-   "company": "Fidelity National Information Services",
-   "title": "Commercial Product Manager 1",
-   "location": "Milwaukee, WI; Jacksonville, FL",
-   "url": "https://fis.wd5.myworkdayjobs.com/searchjobs/job/US-FL-JAX-347/Commercial-Product-Manager-I--FIS-University-Program_JR0311223",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-11-28T02:24:32.406Z",
-   "postedAt": "2026-11-24T00:00:00.000Z"
-  },
-  {
    "company": "Generac",
    "title": "Associate Product Manager",
    "location": "Sussex, WI",
@@ -377,16 +397,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-11-28T02:24:32.406Z",
    "postedAt": "2026-11-19T00:00:00.000Z"
-  },
-  {
-   "company": "Great American Insurance Company",
-   "title": "Technical Product Management Intern - Summer 2027",
-   "location": "Cincinnati, OH",
-   "url": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/Technical-Product-Management-Intern---Summer-2027_R9883-1",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-28T02:24:32.406Z",
-   "postedAt": "2026-11-17T00:00:00.000Z"
   },
   {
    "company": "Highmark Health",
@@ -1629,16 +1639,6 @@
    "postedAt": "2026-10-19T00:00:00.000Z"
   },
   {
-   "company": "Applied Materials",
-   "title": "Product Management 2 New Grad",
-   "location": "Santa Clara, CA",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Product-Management-II-New-College-Grad--Master-s--Santa-Clara--CA-_R2629882",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-10-16T06:01:37.723Z",
-   "postedAt": "2026-10-15T00:00:00.000Z"
-  },
-  {
    "company": "Blue Origin",
    "title": "Terawave Product Management Intern - MBA",
    "location": "Kent, WA",
@@ -2097,26 +2097,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-09-22T05:39:39.890Z",
    "postedAt": "2026-09-22T01:17:50.000Z"
-  },
-  {
-   "company": "Rivian",
-   "title": "MBA Intern Co-op - Product Management Product Development",
-   "location": "Palo Alto, CA",
-   "url": "https://careers.rivian.com/jobs/33793?icims=1",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-22T05:39:39.890Z",
-   "postedAt": "2026-09-22T01:14:13.000Z"
-  },
-  {
-   "company": "Hard Rock Digital",
-   "title": "Associate Product Manager / Associate Game Producer - Casino Games",
-   "location": "Toronto, ON, Canada; Hollywood, FL",
-   "url": "https://hardrockdigital.recruitee.com/o/associate-product-manager-associate-game-producer-casino-games",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-09-21T13:05:22.635Z",
-   "postedAt": "2026-09-21T09:29:08.000Z"
   },
   {
    "company": "General Motors",
