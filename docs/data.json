@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T04:05:21.225Z",
+ "generatedAt": "2026-12-10T19:33:55.449Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -97,16 +97,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-12-08T03:53:40.208Z",
    "postedAt": "2026-12-07T20:15:54.000Z"
-  },
-  {
-   "company": "Milliman",
-   "title": "AI Product Engineer Intern - CMH Health",
-   "location": "Remote in USA",
-   "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-08T03:53:40.208Z",
-   "postedAt": "2026-12-07T23:16:53.000Z"
   },
   {
    "company": "NVIDIA",
@@ -1113,16 +1103,6 @@
    "title": "Product Management Customer Management App Intern",
    "location": "Bethpage, NY",
    "url": "https://www.optimumcareers.com/job/Bethpage-Intern-Product-Management-Customer-Management-App-NY-11714/1449512200/?ats=successfactors",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-11T00:00:16.504Z",
-   "postedAt": "2026-11-10T23:23:34.000Z"
-  },
-  {
-   "company": "Altice USA",
-   "title": "Product Management B2B Broadband Services Intern",
-   "location": "Bethpage, NY",
-   "url": "https://www.optimumcareers.com/job/Bethpage-Intern-Product-Management-B2B-Broadband-Services-NY-11714/1449513100/?ats=successfactors",
    "kind": "intern",
    "source": "Simplify Internships",
    "firstSeen": "2026-11-11T00:00:16.504Z",
@@ -2667,16 +2647,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-08-22T14:37:44.670Z",
    "postedAt": "2026-08-22T14:06:18.000Z"
-  },
-  {
-   "company": "Springs Window Fashions",
-   "title": "Product Management Competitive Product Assessment Intern - Summer 2027",
-   "location": "Middleton, WI",
-   "url": "https://careers-springswindowfashions.icims.com/jobs/12883/job?mobile=true&needsRedirect=false",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-22T14:37:44.670Z",
-   "postedAt": "2026-08-22T14:06:23.000Z"
   },
   {
    "company": "TikTok",
