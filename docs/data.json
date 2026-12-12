@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T02:58:16.822Z",
+ "generatedAt": "2026-12-12T17:46:26.146Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,16 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Pinterest",
+   "title": "Product Manager Intern",
+   "location": "SF",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-12T17:46:26.146Z",
+   "postedAt": "2026-12-12T00:13:54.000Z"
+  },
   {
    "company": "Milliman",
    "title": "AI Product Engineer Intern",
@@ -686,16 +696,6 @@
    "kind": "intern",
    "source": "Simplify Internships",
    "firstSeen": "2026-11-23T00:37:00.272Z",
-   "postedAt": "2026-11-19T00:00:00.000Z"
-  },
-  {
-   "company": "Fiskars Group",
-   "title": "Product Management Intern",
-   "location": "Middleton, WI",
-   "url": "https://fiskars.wd3.myworkdayjobs.com/FiskarsGroup/job/Middleton/Product-Management-Intern--Summer-2027-_JR-009520",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-22T19:58:50.983Z",
    "postedAt": "2026-11-19T00:00:00.000Z"
   },
   {
@@ -1807,16 +1807,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-10-09T23:14:42.554Z",
    "postedAt": "2026-10-09T22:16:42.000Z"
-  },
-  {
-   "company": "CWILL",
-   "title": "Order Tracking Product Management Trainee",
-   "location": "Cary, NC",
-   "url": "https://apply.workable.com/cwill-us/j/DD1A0BECB1/apply",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-10-09T06:41:37.139Z",
-   "postedAt": "2026-10-09T01:18:39.000Z"
   },
   {
    "company": "Axos Bank",
