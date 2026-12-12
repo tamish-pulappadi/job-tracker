@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T09:51:48.875Z",
+ "generatedAt": "2026-12-12T02:58:16.822Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,56 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Milliman",
+   "title": "AI Product Engineer Intern",
+   "location": "Brookfield, WI; Chicago, IL",
+   "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=d159c041-eb0e-4505-913f-aa006818d620",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-12T02:58:16.822Z",
+   "postedAt": "2026-11-20T23:39:34.000Z"
+  },
+  {
+   "company": "Pinterest",
+   "title": "Product Manager Intern 2027 (USA)",
+   "location": "San Francisco, CA, US",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
+   "kind": "intern",
+   "source": "Company board",
+   "firstSeen": "2026-12-12T02:58:16.822Z",
+   "postedAt": "2026-12-11T19:13:54-05:00"
+  },
+  {
+   "company": "TikTok",
+   "title": "AI Product Manager Graduate - Content Ecosystem",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7667472978298767621",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-12T02:58:16.822Z",
+   "postedAt": "2026-08-12T22:08:44.000Z"
+  },
+  {
+   "company": "TikTok",
+   "title": "AI Product Manager Intern",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7717548092419442949",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-12T02:58:16.822Z",
+   "postedAt": "2026-12-11T23:26:15.000Z"
+  },
+  {
+   "company": "Western Governors University",
+   "title": "Software Product Intern",
+   "location": "Salt Lake City, UT",
+   "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-12T02:58:16.822Z",
+   "postedAt": "2026-12-11T00:00:00.000Z"
+  },
   {
    "company": "Micron Technology",
    "title": "DRAM Product Engineer Intern",
@@ -409,26 +459,6 @@
    "postedAt": "2026-11-16T00:00:00.000Z"
   },
   {
-   "company": "Generac",
-   "title": "Associate Product Manager",
-   "location": "Sussex, WI",
-   "url": "https://generac.wd5.myworkdayjobs.com/en-US/external/job/Sussex-WI---USA/Associate-Product-Manager_JR18376",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-11-28T02:24:32.406Z",
-   "postedAt": "2026-11-19T00:00:00.000Z"
-  },
-  {
-   "company": "Highmark Health",
-   "title": "Product Management and Development Intern",
-   "location": "New Mexico; Washington; Kansas; Pennsylvania; North Dakota; Oregon; Delaware; Iowa; California; Washington, DC; Vermont; Wyoming; Connecticut; Texas; Montana; Florida; New Hampshire; Nevada; South Carolina; South Dakota; Georgia; Arizona; Mississippi; Tennessee; Virginia; Arkansas; Minnesota; Colorado; Nebraska; Rhode Island; Utah; Kentucky; West Virginia; NYC; Maryland; Hawaii; Wisconsin; Maine; Massachusetts; North Carolina; Oklahoma; Missouri; Ohio; New Jersey; Indiana; Louisiana; Alaska; Michigan; Illinois; Alabama; Idaho",
-   "url": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Product-Management-and-Development-Intern_J287159",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-28T02:24:32.406Z",
-   "postedAt": "2026-11-19T00:00:00.000Z"
-  },
-  {
    "company": "M&T Bank",
    "title": "Management Development Program New Grad - Commercial Product Management",
    "location": "Buffalo, NY",
@@ -537,6 +567,16 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-26T01:45:21.862Z",
    "postedAt": "2026-11-25T23:48:04.000Z"
+  },
+  {
+   "company": "Dell Technologies",
+   "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
+   "location": "Hopkinton, MA",
+   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-11-25T07:29:32.452Z",
+   "postedAt": "2026-11-25T00:48:51.000Z"
   },
   {
    "company": "Nikkiso",
@@ -707,16 +747,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-11-21T03:56:41.264Z",
    "postedAt": "2026-11-20T23:39:33.000Z"
-  },
-  {
-   "company": "Milliman",
-   "title": "AI Product Engineer Intern",
-   "location": "Brookfield, WI; Chicago, IL",
-   "url": "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=4f353716-eb67-4f11-a274-efee2100be07",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-21T03:56:41.264Z",
-   "postedAt": "2026-11-20T23:39:35.000Z"
   },
   {
    "company": "TransCore",
@@ -1499,16 +1529,6 @@
    "postedAt": "2026-10-23T14:10:56.000Z"
   },
   {
-   "company": "Appian",
-   "title": "Associate Product Engineer",
-   "location": "McLean, VA",
-   "url": "https://job-boards.greenhouse.io/appian/jobs/8264454",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-10-23T19:09:58.690Z",
-   "postedAt": "2026-10-08T22:19:09.000Z"
-  },
-  {
    "company": "Jampack AI",
    "title": "Founding Product Engineer",
    "location": "NYC",
@@ -1809,16 +1829,6 @@
    "postedAt": "2026-10-07T00:00:00.000Z"
   },
   {
-   "company": "Hewlett Packard",
-   "title": "Software Product Manager Intern",
-   "location": "Austin, TX; Fort Collins, CO",
-   "url": "https://hp.wd5.myworkdayjobs.com/externalcareersite/job/Austin-Texas-United-States-of-America/Software-Product-Management-Intern_UNI4516-1",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-08T01:18:36.940Z",
-   "postedAt": "2026-10-07T00:00:00.000Z"
-  },
-  {
    "company": "IXL Learning",
    "title": "Associate Product Manager New Grad",
    "location": "San Mateo, CA",
@@ -2047,16 +2057,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-09-30T00:37:26.593Z",
    "postedAt": "2026-09-29T22:17:17.000Z"
-  },
-  {
-   "company": "Altice USA",
-   "title": "Mobile Device Product Management Intern",
-   "location": "Bethpage, NY",
-   "url": "https://www.optimumcareers.com/job/Bethpage-Intern-Mobile-Device-Product-Management-NY-11714/1434760800/?ats=successfactors",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-29T21:23:10.512Z",
-   "postedAt": "2026-09-29T14:20:05.000Z"
   },
   {
    "company": "W.R. Berkley",
@@ -2297,16 +2297,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-09-11T13:41:21.687Z",
    "postedAt": "2026-07-22T22:04:32.000Z"
-  },
-  {
-   "company": "Robert Bosch Venture Capital",
-   "title": "Product Management AI-Tool Intern - 8 months/40hrs per week",
-   "location": "Farmington Hills, MI",
-   "url": "https://jobs.smartrecruiters.com/BoschGroup/744000148575999",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-09T22:44:50.562Z",
-   "postedAt": "2026-09-09T22:11:10.000Z"
   },
   {
    "company": "TikTok",
