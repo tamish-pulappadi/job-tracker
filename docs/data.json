@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T22:50:58.098Z",
+ "generatedAt": "2026-12-14T10:21:54.156Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -209,16 +209,6 @@
    "postedAt": "2026-12-07T19:26:29.000Z"
   },
   {
-   "company": "Microsoft",
-   "title": "Product Manager",
-   "location": "Redmond, WA",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557027389",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-12-07T14:50:47.676Z",
-   "postedAt": "2026-12-07T10:16:50.000Z"
-  },
-  {
    "company": "Colgate-Palmolive",
    "title": "Digital Product Management Intern",
    "location": "Overland Park, KS",
@@ -347,16 +337,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-05T01:21:04.977Z",
    "postedAt": "2026-08-06T01:18:23.000Z"
-  },
-  {
-   "company": "Elevance Health",
-   "title": "Behavioral Health Product Management Intern",
-   "location": "Atlanta, GA",
-   "url": "https://elevancehealth.wd1.myworkdayjobs.com/ELV-ET/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Behavioral-Health-Product-Management-Intern--Summer-2027_JR211600-1",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-04T09:50:51.522Z",
-   "postedAt": "2026-12-03T00:00:00.000Z"
   },
   {
    "company": "Grasshopper Bank",
@@ -1777,6 +1757,16 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-10-12T23:41:46.559Z",
    "postedAt": "2026-10-12T00:00:00.000Z"
+  },
+  {
+   "company": "Lance",
+   "title": "Product Engineer",
+   "location": "SF",
+   "url": "https://jobs.ashbyhq.com/Lance/294e2602-725c-4d84-a7a0-a1fc602acec8/application?embed=true",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-10-12T17:25:43.421Z",
+   "postedAt": "2026-06-26T14:07:59.000Z"
   },
   {
    "company": "Vertiv",
