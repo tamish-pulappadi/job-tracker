@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T10:21:54.156Z",
+ "generatedAt": "2026-12-15T07:49:52.442Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,56 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Abbott",
+   "title": "Associate Product Manager",
+   "location": "Madison, WI",
+   "url": "https://abbott.wd5.myworkdayjobs.com/abbottcareers2/job/United-States--Madison--1-Exact-Lane/Associate-Product-Manager_31168365-1",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-15T07:49:52.442Z",
+   "postedAt": "2026-12-14T00:00:00.000Z"
+  },
+  {
+   "company": "Carnival Corporation",
+   "title": "Ecommerce Product Intern",
+   "location": "Fort Lauderdale, FL",
+   "url": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CORP/job/14404",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-15T07:49:52.442Z",
+   "postedAt": "2026-12-15T01:57:53.000Z"
+  },
+  {
+   "company": "Jerry",
+   "title": "Product Manager-in-Training",
+   "location": "Palo Alto, CA",
+   "url": "https://jobs.ashbyhq.com/jerry.ai/13fc1324-2a61-4f8b-9a23-a5a766075618/application?embed=true",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-15T07:49:52.442Z",
+   "postedAt": "2026-12-14T00:00:00.000Z"
+  },
+  {
+   "company": "Kashi Clinical Laboratories",
+   "title": "LIMS Product Manager",
+   "location": "Portland, OR",
+   "url": "https://kashilab.bamboohr.com/careers/86/",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-15T07:49:52.442Z",
+   "postedAt": "2026-12-14T23:07:02.000Z"
+  },
+  {
+   "company": "Seaman Corporation",
+   "title": "Product Management & Pricing Intern",
+   "location": "Wooster, OH",
+   "url": "https://jobs.dayforcehcm.com/en-US/seamancorp/CANDIDATEPORTAL/jobs/4207",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-15T07:49:52.442Z",
+   "postedAt": "2026-12-09T05:00:00.000Z"
+  },
   {
    "company": "Pinterest",
    "title": "Product Manager Intern",
@@ -83,16 +133,6 @@
    "title": "Data Product Management Intern",
    "location": "Kansas City, MO",
    "url": "https://umb.wd1.myworkdayjobs.com/UMBExternal/job/Kansas-City-MO/Data-Product-Management-Intern_R-9900-1",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-11T09:51:48.875Z",
-   "postedAt": "2026-12-10T00:00:00.000Z"
-  },
-  {
-   "company": "Zebra Technologies",
-   "title": "Product Management Intern - Advanced Data Capture",
-   "location": "Holtsville, NY",
-   "url": "https://zebra.wd501.myworkdayjobs.com/Zebra_careers/job/Holtsville-New-York/XMLNAME-2027-Summer-Internship--US----Product-Management--Advanced-Data-Capture_JR103648",
    "kind": "intern",
    "source": "Simplify Internships",
    "firstSeen": "2026-12-11T09:51:48.875Z",
@@ -250,16 +290,6 @@
   },
   {
    "company": "Empower",
-   "title": "Product Manager - Mobile Digital Experience & Integration",
-   "location": "Remote in USA",
-   "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Product-Manager--Mobile-Digital-Experience---Integration_R0063890",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-12-05T01:21:04.977Z",
-   "postedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-   "company": "Empower",
    "title": "Product Manager - Web Digital Experience & Integration",
    "location": "Remote in USA",
    "url": "https://empower.wd12.myworkdayjobs.com/empower/job/Nationwide-Remote/Product-Manager--Web-Digital-Experience---Integration_R0063891",
@@ -275,16 +305,6 @@
    "url": "https://iheartmedia.wd5.myworkdayjobs.com/External_iHM/job/New-York-NY-55th-St/Digital-Product-Management-Intern_Req39758-3",
    "kind": "intern",
    "source": "Simplify Internships",
-   "firstSeen": "2026-12-05T01:21:04.977Z",
-   "postedAt": "2026-12-04T00:00:00.000Z"
-  },
-  {
-   "company": "Jerry",
-   "title": "Product Manager-in-Training",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.ashbyhq.com/jerry.ai/e804d180-d752-46cd-bf9e-c85bfbf332f2/application?embed=true",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
    "firstSeen": "2026-12-05T01:21:04.977Z",
    "postedAt": "2026-12-04T00:00:00.000Z"
   },
@@ -417,6 +437,16 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-02T17:01:36.746Z",
    "postedAt": "2026-12-01T00:00:00.000Z"
+  },
+  {
+   "company": "United Educators",
+   "title": "Product Management Intern",
+   "location": "Bethesda, MD",
+   "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-02T17:01:36.746Z",
+   "postedAt": "2026-12-01T21:17:43.000Z"
   },
   {
    "company": "Veradigm",
@@ -707,16 +737,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-21T03:56:41.264Z",
    "postedAt": "2026-11-20T23:17:55.000Z"
-  },
-  {
-   "company": "Method",
-   "title": "Product Management Intern",
-   "location": "Remote in USA; Santa Clara, CA; Charlotte, NC; NYC; Remote in Canada",
-   "url": "https://job-boards.greenhouse.io/method/jobs/8207585003",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-21T03:56:41.264Z",
-   "postedAt": "2026-11-20T19:24:46.000Z"
   },
   {
    "company": "Milliman",
@@ -1329,6 +1349,16 @@
    "postedAt": "2026-11-02T00:00:00.000Z"
   },
   {
+   "company": "Intercontinental Exchange",
+   "title": "Product Management Intern",
+   "location": "Atlanta, GA",
+   "url": "https://ice.jibeapply.com/jobs/14065?icims=1",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-10-31T07:47:26.083Z",
+   "postedAt": "2026-10-23T20:09:00.000Z"
+  },
+  {
    "company": "Signify",
    "title": "Product Manager Intern",
    "location": "Aurora, CO",
@@ -1463,16 +1493,6 @@
    "title": "Product Intern",
    "location": "LA; San Diego, CA",
    "url": "https://axos.wd5.myworkdayjobs.com/Axos/job/Los-Angeles-CA/Product-Intern_JR5661",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-26T23:20:50.756Z",
-   "postedAt": "2026-10-26T00:00:00.000Z"
-  },
-  {
-   "company": "HCSC",
-   "title": "Product Engineer Intern",
-   "location": "Chicago, IL; Richardson, TX",
-   "url": "https://hcsc.wd1.myworkdayjobs.com/en-US/HCSC_External/job/IL---Chicago/Early-Careers---Product-Engineering-Developer-Intern_R0059492",
    "kind": "intern",
    "source": "Simplify Internships",
    "firstSeen": "2026-10-26T23:20:50.756Z",
@@ -2259,6 +2279,16 @@
    "postedAt": "2026-09-11T22:13:17.000Z"
   },
   {
+   "company": "Momentive",
+   "title": "Product Management Intern - Specialty Additives",
+   "location": "Friendly, WV",
+   "url": "https://momentive.wd1.myworkdayjobs.com/MC/job/US-WV-Friendly/Summer-2027-Product-Management-Intern_R9816",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-09-11T23:52:00.894Z",
+   "postedAt": "2026-09-11T00:00:00.000Z"
+  },
+  {
    "company": "Tesla",
    "title": "Commercial Charging Product Management Intern - Energy Engineering",
    "location": "Palo Alto, CA",
@@ -2267,16 +2297,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-09-11T23:52:00.894Z",
    "postedAt": "2026-09-11T22:27:52.000Z"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "Career Accelerator Program - Product Engineer",
-   "location": "United States",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016672",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-09-11T13:41:21.687Z",
-   "postedAt": "2026-07-22T22:04:32.000Z"
   },
   {
    "company": "TikTok",
