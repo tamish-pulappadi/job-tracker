@@ -1,13 +1,23 @@
 {
- "generatedAt": "2026-12-16T03:21:03.181Z",
+ "generatedAt": "2026-12-16T14:41:19.149Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=280"
  ],
  "jobs": [
+  {
+   "company": "Cheiron",
+   "title": "Associate Product Manager - Technical",
+   "location": "Los Altos, CA",
+   "url": "https://jobs.ashbyhq.com/cheiron/ac19568b-2599-40b4-bbf5-0ca487a86032/application?embed=true",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-16T14:41:19.149Z",
+   "postedAt": "2026-12-16T00:00:00.000Z"
+  },
   {
    "company": "Akamai Technologies",
    "title": "Product Management Intern",
@@ -433,16 +443,6 @@
    "title": "Digital Product Management Intern",
    "location": "Greensboro, NC",
    "url": "https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-03T18:47:43.764Z",
-   "postedAt": "2026-12-02T00:00:00.000Z"
-  },
-  {
-   "company": "State Street",
-   "title": "Liquidity Product Intern - Liquidity Product Team",
-   "location": "Boston, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Office---Liquidity-Product-Team--Summer-Internship-2027_R-801794",
    "kind": "intern",
    "source": "Simplify Internships",
    "firstSeen": "2026-12-03T18:47:43.764Z",
@@ -2127,16 +2127,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-09-16T15:05:49.239Z",
    "postedAt": "2026-09-16T14:17:13.000Z"
-  },
-  {
-   "company": "Cheiron",
-   "title": "Associate Product Manager - Technical",
-   "location": "Los Altos, CA",
-   "url": "https://jobs.ashbyhq.com/cheiron/a8514f9b-17d9-40a0-8674-a07543bb86d0/application?embed=true",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-09-16T10:17:04.347Z",
-   "postedAt": "2026-09-16T06:15:37.000Z"
   },
   {
    "company": "Cheiron",
