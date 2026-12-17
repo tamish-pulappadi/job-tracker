@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T02:37:52.466Z",
+ "generatedAt": "2026-12-17T08:52:05.276Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,26 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "NetApp",
+   "title": "Product Manager Intern",
+   "location": "Morrisville, NC; San Jose, CA",
+   "url": "https://jobs.netapp.com/job/San-Jose-Intern-Product-Manager-CA-95128/1450623700/?ats=successfactors",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-17T08:52:05.276Z",
+   "postedAt": "2026-11-13T23:02:50.000Z"
+  },
+  {
+   "company": "Qualcomm",
+   "title": "Product Management Intern",
+   "location": "Seattle, WA; Louisville, KY; Austin, TX; Irvine, CA; Raleigh, NC; Santa Clara, CA; Bridgewater, NJ; Boxborough, MA; NYC; Chandler, AZ; Boulder, CO; San Diego, CA",
+   "url": "https://qualcomm.eightfold.ai/careers/job/446720741706",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-17T08:52:05.276Z",
+   "postedAt": "2026-09-18T22:24:28.000Z"
+  },
   {
    "company": "Disco",
    "title": "Junior AI Product Engineer",
