@@ -1,13 +1,87 @@
 {
- "generatedAt": "2026-12-17T23:20:25.644Z",
+ "generatedAt": "2026-12-18T02:32:50.071Z",
  "companiesTracked": 94,
  "failures": [
-  "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
+  "Airtable: 429 https://boards-api.greenhouse.io/v1/boards/airtable/jobs",
+  "Airbnb: 429 https://boards-api.greenhouse.io/v1/boards/airbnb/jobs",
+  "Amplitude: 429 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
+  "Affirm: 429 https://boards-api.greenhouse.io/v1/boards/affirm/jobs",
+  "Anthropic: 429 https://boards-api.greenhouse.io/v1/boards/anthropic/jobs",
+  "Attentive: 429 https://boards-api.greenhouse.io/v1/boards/attentive/jobs",
+  "Block: 429 https://boards-api.greenhouse.io/v1/boards/block/jobs",
+  "Carta: 429 https://boards-api.greenhouse.io/v1/boards/carta/jobs",
+  "Asana: 429 https://boards-api.greenhouse.io/v1/boards/asana/jobs",
+  "Checkr: 429 https://boards-api.greenhouse.io/v1/boards/checkr/jobs",
+  "Chime: 429 https://boards-api.greenhouse.io/v1/boards/chime/jobs",
+  "Cloudflare: 429 https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
-  "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
+  "Databricks: 429 https://boards-api.greenhouse.io/v1/boards/databricks/jobs",
+  "Datadog: 429 https://boards-api.greenhouse.io/v1/boards/datadog/jobs",
+  "Coinbase: 429 https://boards-api.greenhouse.io/v1/boards/coinbase/jobs",
+  "Brex: 429 https://boards-api.greenhouse.io/v1/boards/brex/jobs",
+  "Discord: 429 https://boards-api.greenhouse.io/v1/boards/discord/jobs",
+  "DoorDash: 429 https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs",
+  "Dropbox: 429 https://boards-api.greenhouse.io/v1/boards/dropbox/jobs",
+  "Faire: 429 https://boards-api.greenhouse.io/v1/boards/faire/jobs",
+  "Figma: 429 https://boards-api.greenhouse.io/v1/boards/figma/jobs",
+  "Epic Games: 429 https://boards-api.greenhouse.io/v1/boards/epicgames/jobs",
+  "Duolingo: 429 https://boards-api.greenhouse.io/v1/boards/duolingo/jobs",
+  "Flexport: 429 https://boards-api.greenhouse.io/v1/boards/flexport/jobs",
+  "Gusto: 429 https://boards-api.greenhouse.io/v1/boards/gusto/jobs",
+  "Instabase: 429 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
+  "GitLab: 429 https://boards-api.greenhouse.io/v1/boards/gitlab/jobs",
+  "Instacart: 429 https://boards-api.greenhouse.io/v1/boards/instacart/jobs",
+  "Intercom: 429 https://boards-api.greenhouse.io/v1/boards/intercom/jobs",
+  "Klaviyo: 429 https://boards-api.greenhouse.io/v1/boards/klaviyo/jobs",
+  "LaunchDarkly: 429 https://boards-api.greenhouse.io/v1/boards/launchdarkly/jobs",
+  "Lattice: 429 https://boards-api.greenhouse.io/v1/boards/lattice/jobs",
+  "Mercury: 429 https://boards-api.greenhouse.io/v1/boards/mercury/jobs",
+  "Lyft: 429 https://boards-api.greenhouse.io/v1/boards/lyft/jobs",
+  "Mixpanel: 429 https://boards-api.greenhouse.io/v1/boards/mixpanel/jobs",
+  "MongoDB: 429 https://boards-api.greenhouse.io/v1/boards/mongodb/jobs",
+  "Monzo: 429 https://boards-api.greenhouse.io/v1/boards/monzo/jobs",
+  "Nuro: 429 https://boards-api.greenhouse.io/v1/boards/nuro/jobs",
+  "Okta: 429 https://boards-api.greenhouse.io/v1/boards/okta/jobs",
+  "PagerDuty: 429 https://boards-api.greenhouse.io/v1/boards/pagerduty/jobs",
+  "Pinterest: 429 https://boards-api.greenhouse.io/v1/boards/pinterest/jobs",
+  "Reddit: 429 https://boards-api.greenhouse.io/v1/boards/reddit/jobs",
+  "Robinhood: 429 https://boards-api.greenhouse.io/v1/boards/robinhood/jobs",
+  "Roblox: 429 https://boards-api.greenhouse.io/v1/boards/roblox/jobs",
+  "Samsara: 429 https://boards-api.greenhouse.io/v1/boards/samsara/jobs",
+  "Scale AI: 429 https://boards-api.greenhouse.io/v1/boards/scaleai/jobs",
+  "Sigma Computing: 429 https://boards-api.greenhouse.io/v1/boards/sigmacomputing/jobs",
+  "Squarespace: 429 https://boards-api.greenhouse.io/v1/boards/squarespace/jobs",
+  "Stripe: 429 https://boards-api.greenhouse.io/v1/boards/stripe/jobs",
+  "Twitch: 429 https://boards-api.greenhouse.io/v1/boards/twitch/jobs",
+  "Typeface: 429 https://boards-api.greenhouse.io/v1/boards/typeface/jobs",
+  "Vercel: 429 https://boards-api.greenhouse.io/v1/boards/vercel/jobs",
+  "Verkada: 429 https://boards-api.greenhouse.io/v1/boards/verkada/jobs",
+  "Twilio: 429 https://boards-api.greenhouse.io/v1/boards/twilio/jobs",
+  "Webflow: 429 https://boards-api.greenhouse.io/v1/boards/webflow/jobs",
+  "Waymo: 429 https://boards-api.greenhouse.io/v1/boards/waymo/jobs",
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "3M",
+   "title": "MBA Product Management Intern - Transportation & Electronics Business Group, TEBG",
+   "location": "Maplewood, MN",
+   "url": "https://3m.wd1.myworkdayjobs.com/en-US/Search/job/US-Minnesota-Maplewood/Internship---2027-MBA-Product-Management-Intern---Transportation---Electronics-Business-Group--TEBG-_R01175747",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-18T02:32:50.071Z",
+   "postedAt": "2026-12-17T00:00:00.000Z"
+  },
+  {
+   "company": "FieldPulse",
+   "title": "Associate Product Manager",
+   "location": "Dallas, TX",
+   "url": "https://ats.rippling.com/fieldpulse/jobs/98527465-4bad-4609-834a-925c32847c42",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-18T02:32:50.071Z",
+   "postedAt": "2026-12-17T23:50:10.000Z"
+  },
   {
    "company": "Allegion",
    "title": "Product Management Intern",
@@ -97,16 +171,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-12-16T22:21:36.081Z",
    "postedAt": "2026-12-16T18:55:19.000Z"
-  },
-  {
-   "company": "Robinhood",
-   "title": "Associate Product Manager",
-   "location": "New York, NY",
-   "url": "https://boards.greenhouse.io/robinhood/jobs/8469698?t=gh_src=&gh_jid=8469698",
-   "kind": "newgrad",
-   "source": "Company board",
-   "firstSeen": "2026-12-16T22:21:36.081Z",
-   "postedAt": "2026-12-09T14:02:30-05:00"
   },
   {
    "company": "Tesla",
@@ -257,16 +321,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-12T02:58:16.822Z",
    "postedAt": "2026-11-20T23:39:34.000Z"
-  },
-  {
-   "company": "Pinterest",
-   "title": "Product Manager Intern 2027 (USA)",
-   "location": "San Francisco, CA, US",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8443069",
-   "kind": "intern",
-   "source": "Company board",
-   "firstSeen": "2026-12-12T02:58:16.822Z",
-   "postedAt": "2026-12-11T19:13:54-05:00"
   },
   {
    "company": "TikTok",
@@ -1829,16 +1883,6 @@
    "postedAt": "2026-10-15T00:00:00.000Z"
   },
   {
-   "company": "General Motors",
-   "title": "Product Management Intern - Vehicle Autonomy",
-   "location": "Sunnyvale, CA",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Intern---Product-Management--Vehicle-Autonomy--MS-or-MBA-_JR-202622449",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-15T01:50:18.175Z",
-   "postedAt": "2026-10-14T00:00:00.000Z"
-  },
-  {
    "company": "Prologis",
    "title": "AI Product Management Intern",
    "location": "Denver, CO",
@@ -2269,16 +2313,6 @@
    "postedAt": "2026-09-15T22:22:22.000Z"
   },
   {
-   "company": "Stripe",
-   "title": "Product Manager: New Grad Accelerator",
-   "location": "San Francisco, New York City, Seattle",
-   "url": "https://stripe.com/jobs/search?gh_jid=7737124",
-   "kind": "newgrad",
-   "source": "Company board",
-   "firstSeen": "2026-09-16T00:54:48.541Z",
-   "postedAt": "2026-03-20T18:26:06-04:00"
-  },
-  {
    "company": "Intuit",
    "title": "Product Manager Intern",
    "location": "Mountain View, CA; San Diego, CA",
@@ -2347,16 +2381,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-09-09T05:36:15.172Z",
    "postedAt": "2026-09-09T01:20:40.000Z"
-  },
-  {
-   "company": "Coinbase",
-   "title": "Associate Product Manager Intern",
-   "location": "Hybrid - San Francisco, CA",
-   "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322",
-   "kind": "intern",
-   "source": "Company board",
-   "firstSeen": "2026-09-08T22:49:24.765Z",
-   "postedAt": "2026-09-08T18:13:14-04:00"
   },
   {
    "company": "ID.me",
