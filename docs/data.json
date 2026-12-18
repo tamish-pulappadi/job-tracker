@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T19:58:05.593Z",
+ "generatedAt": "2026-12-18T23:21:39.183Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -467,16 +467,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-08T03:53:40.208Z",
    "postedAt": "2026-12-07T00:00:00.000Z"
-  },
-  {
-   "company": "Smartsheet",
-   "title": "Product Management Intern - AI Experiences Team",
-   "location": "Bellevue, WA",
-   "url": "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8457673",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-08T03:53:40.208Z",
-   "postedAt": "2026-12-07T19:26:29.000Z"
   },
   {
    "company": "Colgate-Palmolive",
@@ -1629,16 +1619,6 @@
    "postedAt": "2026-09-09T00:00:00.000Z"
   },
   {
-   "company": "Micron Technology",
-   "title": "CMBU Product Management Intern",
-   "location": "San Jose, CA",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/San-Jose-CA/Intern---CMBU-Product-Management_JR115941",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-27T22:56:05.470Z",
-   "postedAt": "2026-10-27T00:00:00.000Z"
-  },
-  {
    "company": "Axos Bank",
    "title": "Product Intern",
    "location": "LA; San Diego, CA",
@@ -1787,16 +1767,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-10-20T01:47:28.680Z",
    "postedAt": "2026-10-20T01:09:06.000Z"
-  },
-  {
-   "company": "Applied Materials",
-   "title": "Service Product Manager New Grad - Product Line Management",
-   "location": "Austin, TX; Santa Clara, CA",
-   "url": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Service-Product-Manager-Product-Line-Management-New-College-Grad--Master-s--Santa-Clara--CA-Austin--TX-_R2629842",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-10-19T23:04:48.544Z",
-   "postedAt": "2026-10-19T00:00:00.000Z"
   },
   {
    "company": "NVIDIA",
@@ -2397,16 +2367,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-09-08T17:32:16.896Z",
    "postedAt": "2026-09-08T16:16:25.000Z"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "Product Engineering Intern",
-   "location": "Knoxville, TN; Dallas, TX; Phoenix, AZ; Tucson, AZ",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017579",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-08T17:32:16.896Z",
-   "postedAt": "2026-09-08T16:16:24.000Z"
   },
   {
    "company": "Solidigm",
