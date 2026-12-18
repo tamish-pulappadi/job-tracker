@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T15:30:14.809Z",
+ "generatedAt": "2026-12-18T19:58:05.593Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,26 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Medline",
+   "title": "MBA Intern - Product Management",
+   "location": "Chicago, IL; Northfield, IL",
+   "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/MBA-Intern--Product-Management---Summer-2027_R2615805",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-18T19:58:05.593Z",
+   "postedAt": "2026-08-07T00:00:00.000Z"
+  },
+  {
+   "company": "Rubrik",
+   "title": "Product Management Intern - MBA",
+   "location": "Palo Alto, CA",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8306434?gh_jid=8306434",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-18T19:58:05.593Z",
+   "postedAt": "2026-12-18T18:56:09.000Z"
+  },
   {
    "company": "Ria Money Transfer",
    "title": "Associate Product Manager - Omnichannel",
@@ -627,16 +647,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-02T17:01:36.746Z",
    "postedAt": "2026-12-01T00:00:00.000Z"
-  },
-  {
-   "company": "United Educators",
-   "title": "Product Management Intern",
-   "location": "Bethesda, MD",
-   "url": "https://www.ue.org/about-ue/careers/job-openings?gh_jid=5313569007",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-02T17:01:36.746Z",
-   "postedAt": "2026-12-01T21:17:43.000Z"
   },
   {
    "company": "Veradigm",
@@ -2469,16 +2479,6 @@
    "postedAt": "2026-09-02T00:00:00.000Z"
   },
   {
-   "company": "John Deere",
-   "title": "Application Engineering Intern - JDPS Application Engineering - Product Engineering",
-   "location": "Waterloo, IA",
-   "url": "https://johndeere.eightfold.ai/careers/job/137483157846",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-03T09:11:25.581Z",
-   "postedAt": "2026-09-03T03:53:15.000Z"
-  },
-  {
    "company": "Newrez",
    "title": "Data Product Engineering Operations Specialist - Multiple Teams",
    "location": "Coppell, TX",
@@ -2566,16 +2566,6 @@
    "kind": "intern",
    "source": "Simplify Internships",
    "firstSeen": "2026-08-31T23:24:35.217Z",
-   "postedAt": "2026-08-31T00:00:00.000Z"
-  },
-  {
-   "company": "Medline",
-   "title": "Product Management Intern - Summer 2027",
-   "location": "Chicago, IL; Northfield, IL",
-   "url": "https://medline.wd5.myworkdayjobs.com/en-US/Medline/job/Northfield-Illinois/Product-Management-Intern---Summer-2027_R2616983",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-31T19:41:57.516Z",
    "postedAt": "2026-08-31T00:00:00.000Z"
   },
   {
