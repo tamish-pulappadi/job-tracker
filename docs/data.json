@@ -1,13 +1,23 @@
 {
- "generatedAt": "2026-12-19T02:24:33.600Z",
+ "generatedAt": "2026-12-19T08:14:47.203Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
+  "Visa: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
  ],
  "jobs": [
+  {
+   "company": "Jerry",
+   "title": "Product Manager-in-Training",
+   "location": "Palo Alto, CA",
+   "url": "https://jobs.ashbyhq.com/jerry.ai/eaab1f82-ac20-4178-9ff4-f69f0d65aadd/application?embed=true",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-19T08:14:47.203Z",
+   "postedAt": "2026-12-19T00:00:00.000Z"
+  },
   {
    "company": "Eulerity",
    "title": "AI-First Product Manager Intern",
@@ -307,16 +317,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-15T07:49:52.442Z",
    "postedAt": "2026-12-15T01:57:53.000Z"
-  },
-  {
-   "company": "Jerry",
-   "title": "Product Manager-in-Training",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.ashbyhq.com/jerry.ai/13fc1324-2a61-4f8b-9a23-a5a766075618/application?embed=true",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-12-15T07:49:52.442Z",
-   "postedAt": "2026-12-14T00:00:00.000Z"
   },
   {
    "company": "Kashi Clinical Laboratories",
@@ -2387,16 +2387,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-09-08T17:32:16.896Z",
    "postedAt": "2026-09-08T14:10:29.000Z"
-  },
-  {
-   "company": "Texas Instruments",
-   "title": "Product Engineer",
-   "location": "Knoxville, TN; Dallas, TX; Phoenix, AZ; Tucson, AZ",
-   "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017581",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-09-08T17:32:16.896Z",
-   "postedAt": "2026-09-08T16:16:25.000Z"
   },
   {
    "company": "Solidigm",
