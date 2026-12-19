@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T23:21:39.183Z",
+ "generatedAt": "2026-12-19T02:24:33.600Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,46 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Eulerity",
+   "title": "AI-First Product Manager Intern",
+   "location": "NYC",
+   "url": "https://job-boards.greenhouse.io/eulerity/jobs/4737530006",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-19T02:24:33.600Z",
+   "postedAt": "2026-12-18T19:55:57.000Z"
+  },
+  {
+   "company": "OpusClip",
+   "title": "Product Manager Intern",
+   "location": "Mountain View, CA",
+   "url": "https://jobs.ashbyhq.com/opusclip/26ae2e7c-2a11-453f-a661-96431051a939/application?embed=true",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-19T02:24:33.600Z",
+   "postedAt": "2026-12-18T00:00:00.000Z"
+  },
+  {
+   "company": "Rubrik",
+   "title": "Product Management Intern - Identity Resilience",
+   "location": "Palo Alto, CA",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8394140?gh_jid=8394140",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-19T02:24:33.600Z",
+   "postedAt": "2026-12-18T21:04:44.000Z"
+  },
+  {
+   "company": "Santander",
+   "title": "Digital Product Management & Transformation Intern",
+   "location": "Miami, FL; NYC",
+   "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-19T02:24:33.600Z",
+   "postedAt": "2026-12-18T00:00:00.000Z"
+  },
   {
    "company": "Medline",
    "title": "MBA Intern - Product Management",
@@ -2177,16 +2217,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-09-22T05:39:39.890Z",
    "postedAt": "2026-09-22T01:17:50.000Z"
-  },
-  {
-   "company": "General Motors",
-   "title": "Product Management Intern - Digital Product",
-   "location": "Austin, TX; Warren, MI",
-   "url": "https://generalmotors.wd5.myworkdayjobs.com/en-CA/Careers_GM/job/Warren-Michigan-United-States-of-America/XMLNAME-2027-Summer-Intern---Digital-Product--Product-Management--MBA-_JR-202620538",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-19T01:20:38.555Z",
-   "postedAt": "2026-09-18T00:00:00.000Z"
   },
   {
    "company": "Tesla",
