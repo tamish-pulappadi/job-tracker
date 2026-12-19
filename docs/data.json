@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-19T08:14:47.203Z",
+ "generatedAt": "2026-12-19T14:13:41.309Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
   {
@@ -2977,16 +2977,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-07-27T17:46:09.090Z",
    "postedAt": "2026-07-23T22:35:21.000Z"
-  },
-  {
-   "company": "Bridger",
-   "title": "Early Career Product Engineer",
-   "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/bridger/5a4a77e4-31a0-40c6-8e3d-9b5c6205943f/application?embed=true",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-07-27T17:46:09.090Z",
-   "postedAt": "2026-07-23T22:22:43.000Z"
   },
   {
    "company": "Globus Medical",
