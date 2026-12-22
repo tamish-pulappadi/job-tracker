@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T23:43:24.196Z",
+ "generatedAt": "2026-12-22T04:16:19.056Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -757,6 +757,16 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-28T10:41:15.543Z",
    "postedAt": "2026-11-16T00:00:00.000Z"
+  },
+  {
+   "company": "ASML",
+   "title": "Optical Imaging Product Engineer Intern",
+   "location": "San Jose, CA",
+   "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Optical-Imaging-Product-Engineer_J-00355188",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-11-28T02:24:32.406Z",
+   "postedAt": "2026-11-17T00:00:00.000Z"
   },
   {
    "company": "M&T Bank",
