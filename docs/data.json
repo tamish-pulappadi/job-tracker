@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T10:54:03.064Z",
+ "generatedAt": "2026-12-23T17:40:56.007Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,36 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "AeroVironment",
+   "title": "Test Product Engineering Intern",
+   "location": "Simi Valley, CA",
+   "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Simi-Valley-CA/Test-Product-Engineering-Intern_8537",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-23T17:40:56.007Z",
+   "postedAt": "2026-09-16T00:00:00.000Z"
+  },
+  {
+   "company": "INNIO",
+   "title": "Product Management Intern",
+   "location": "Waukesha, WI",
+   "url": "https://jobs.jobvite.com/innio/job/oJHfBfw0?nl=1&nl=1&fr=false",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-23T17:40:56.007Z",
+   "postedAt": "2026-12-23T15:44:31.000Z"
+  },
+  {
+   "company": "Nowadays",
+   "title": "Product Engineer Intern",
+   "location": "SF",
+   "url": "https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a/application?embed=true",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-23T17:40:56.007Z",
+   "postedAt": "2026-12-23T00:00:00.000Z"
+  },
   {
    "company": "Santander",
    "title": "Digital Product Management Intern",
@@ -2977,16 +3007,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-07-27T17:46:09.090Z",
    "postedAt": "2026-06-13T09:41:59.000Z"
-  },
-  {
-   "company": "Micron Technology",
-   "title": "HBM Product Manager – New College Grad",
-   "location": "Boise, ID",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/HBM-Product-Manager--New-College-Grad-_JR102001",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-07-27T17:46:09.090Z",
-   "postedAt": "2026-07-04T11:55:53.000Z"
   },
   {
    "company": "MyEmployment",
