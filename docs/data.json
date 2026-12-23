@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T03:38:59.919Z",
+ "generatedAt": "2026-12-23T10:54:03.064Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -67,16 +67,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-12-21T17:25:59.463Z",
    "postedAt": "2026-12-21T16:00:14.000Z"
-  },
-  {
-   "company": "Jerry",
-   "title": "Product Manager-in-Training",
-   "location": "Palo Alto, CA",
-   "url": "https://jobs.ashbyhq.com/jerry.ai/eaab1f82-ac20-4178-9ff4-f69f0d65aadd/application?embed=true",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-12-19T08:14:47.203Z",
-   "postedAt": "2026-12-19T00:00:00.000Z"
   },
   {
    "company": "Eulerity",
@@ -889,16 +879,6 @@
    "postedAt": "2026-11-25T23:48:04.000Z"
   },
   {
-   "company": "Dell Technologies",
-   "title": "Forward Deployed AI Engineer - Technical Program Management - AI Delivery and Enablement",
-   "location": "Hopkinton, MA",
-   "url": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/299999",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-11-25T07:29:32.452Z",
-   "postedAt": "2026-11-25T00:48:51.000Z"
-  },
-  {
    "company": "Nikkiso",
    "title": "Product Management Intern",
    "location": "Huntington Beach, CA",
@@ -1217,16 +1197,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-13T03:03:43.632Z",
    "postedAt": "2026-11-12T00:00:00.000Z"
-  },
-  {
-   "company": "Dover",
-   "title": "Product Management Intern",
-   "location": "Keosauqua, IA",
-   "url": "https://dover.wd103.myworkdayjobs.com/Dover/job/Keosauqua-Iowa-USA/Product-Management-Intern_JR102326",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-12T17:27:46.661Z",
-   "postedAt": "2026-10-27T00:00:00.000Z"
   },
   {
    "company": "Dover",
