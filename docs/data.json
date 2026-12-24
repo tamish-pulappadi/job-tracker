@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T02:34:48.177Z",
+ "generatedAt": "2026-12-24T09:21:02.613Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,16 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Consumers Credit Union",
+   "title": "Product Management Intern",
+   "location": "Lake Forest, IL",
+   "url": "https://recruiting2.ultipro.com/CON1054CONCO/JobBoard/a658f01c-f89f-4b34-9b92-d0362df70fb4/OpportunityDetail?opportunityId=96be8e4a-eef6-4e2f-9b41-c5fde0e6cd22",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-24T09:21:02.613Z",
+   "postedAt": "2026-12-24T02:08:38.000Z"
+  },
   {
    "company": "Adobe",
    "title": "GTM AI Product Management Intern",
