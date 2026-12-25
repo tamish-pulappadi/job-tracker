@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T15:52:45.394Z",
+ "generatedAt": "2026-12-25T21:00:44.076Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,106 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "BetaNXT",
+   "title": "Product Engineering Intern",
+   "location": "Cary, NC",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856170953_99&requisitionId=9200856170953_99",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-25T21:00:44.076Z",
+   "postedAt": "2026-12-25T19:32:45.000Z"
+  },
+  {
+   "company": "BetaNXT",
+   "title": "Product Management Intern",
+   "location": "NYC",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=9200856169709_105&requisitionId=9200856169709_105",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-25T21:00:44.076Z",
+   "postedAt": "2026-12-25T19:32:45.000Z"
+  },
+  {
+   "company": "Boardwalk Pipelines",
+   "title": "Innovation & Product Management Intern",
+   "location": "Houston, TX",
+   "url": "https://jobs.dayforcehcm.com/en-US/bwp/CANDIDATEPORTAL/jobs/8585",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-25T21:00:44.076Z",
+   "postedAt": "2026-12-14T07:00:00.000Z"
+  },
+  {
+   "company": "iA",
+   "title": "Product Management Intern",
+   "location": "Binghamton, NY",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93fdfc70-37a2-4cde-ba86-0da4925db4c8&jobId=9200936048414_1&requisitionId=9200936048414_1",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-25T21:00:44.076Z",
+   "postedAt": "2026-12-25T15:29:43.000Z"
+  },
+  {
+   "company": "IBM",
+   "title": "Entry Level Product Management",
+   "location": "Poughkeepsie, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=130794",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-25T21:00:44.076Z",
+   "postedAt": "2026-12-25T15:40:43.000Z"
+  },
+  {
+   "company": "IBM",
+   "title": "Product Manager Co-op",
+   "location": "Austin, TX; San Jose, CA; Durham, NC; Lowell, MA",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128508",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-25T21:00:44.076Z",
+   "postedAt": "2026-12-25T15:42:58.000Z"
+  },
+  {
+   "company": "IBM",
+   "title": "Product Manager Intern",
+   "location": "Austin, TX; San Jose, CA; Durham, NC; Lowell, MA",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=128509",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-25T21:00:44.076Z",
+   "postedAt": "2026-12-25T15:42:25.000Z"
+  },
+  {
+   "company": "IBM",
+   "title": "Product Management Intern",
+   "location": "Yorktown Heights, NY",
+   "url": "https://careers.ibm.com/en_US/careers/JobDetail?jobId=136426",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-25T21:00:44.076Z",
+   "postedAt": "2026-12-25T15:40:58.000Z"
+  },
+  {
+   "company": "Siemens",
+   "title": "Physical Design & Product Engineering Intern - EDA",
+   "location": "Santa Clara, CA",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/531573",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-25T21:00:44.076Z",
+   "postedAt": "2026-12-25T15:55:24.000Z"
+  },
+  {
+   "company": "Siemens",
+   "title": "Software Engineer Intern - Product Engineering Software",
+   "location": "Costa Mesa, CA",
+   "url": "https://siemens.avature.net/en_US/externaljobs/JobDetail/532917",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-25T21:00:44.076Z",
+   "postedAt": "2026-12-25T15:47:00.000Z"
+  },
   {
    "company": "HMSA",
    "title": "Associate Technical Product Manager",
