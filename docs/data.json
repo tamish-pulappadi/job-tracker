@@ -1,13 +1,33 @@
 {
- "generatedAt": "2026-12-25T08:22:43.770Z",
+ "generatedAt": "2026-12-25T15:52:45.394Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=60"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "HMSA",
+   "title": "Associate Technical Product Manager",
+   "location": "Honolulu, HI",
+   "url": "https://myjobs.adp.com/hmsacareers/cx/job-details?reqId=5001239989406",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-25T15:52:45.394Z",
+   "postedAt": "2026-12-25T15:11:18.000Z"
+  },
+  {
+   "company": "LG Energy Solution Vertech",
+   "title": "Product Management Co-op",
+   "location": "Westborough, MA",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=3e0b4a5d-028d-41c6-be9e-a5b222313f88&jobId=9201856277462_1&requisitionId=9201856277462_1",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-25T15:52:45.394Z",
+   "postedAt": "2026-12-25T15:18:02.000Z"
+  },
   {
    "company": "Hilco Vision",
    "title": "Associate Product Manager",
@@ -2677,16 +2697,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-08-25T11:51:55.190Z",
    "postedAt": "2026-08-25T00:00:00.000Z"
-  },
-  {
-   "company": "TikTok",
-   "title": "Product Manager Intern - Pgc",
-   "location": "San Jose, CA",
-   "url": "https://lifeattiktok.com/search/7673365923163638069",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-08-25T01:15:18.830Z",
-   "postedAt": "2026-08-24T23:37:36.000Z"
   },
   {
    "company": "BNY",
