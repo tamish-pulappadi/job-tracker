@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T14:10:56.712Z",
+ "generatedAt": "2026-12-26T18:49:49.509Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,26 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Identity Digital",
+   "title": "Associate Product Manager",
+   "location": "Denver, CO",
+   "url": "https://identitydigital.clearcompany.com/careers/jobs/95474ec6-cbd4-8a93-46ed-cca188057b54/apply",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-26T18:49:49.509Z",
+   "postedAt": "2026-12-26T15:05:05.000Z"
+  },
+  {
+   "company": "NEOGOV",
+   "title": "Product Manager - Recruiting & Commercial Strategy",
+   "location": "Remote in USA",
+   "url": "https://www.governmentjobs.com/careers/neogovpe/jobs/5565629-0",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-26T18:49:49.509Z",
+   "postedAt": "2026-12-01T08:00:00.000Z"
+  },
   {
    "company": "Boats Group",
    "title": "Product Manager Intern",
