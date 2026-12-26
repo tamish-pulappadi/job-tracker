@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T18:49:49.509Z",
+ "generatedAt": "2026-12-26T22:33:39.854Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,36 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "American Society of Anesthesiologists",
+   "title": "Quality Summer Intern - Product Management",
+   "location": "Schaumburg, IL",
+   "url": "https://recruiting2.ultipro.com/AME1090ASAN/JobBoard/79dc62ee-25a8-40d7-92fe-8327b8e4afb5/OpportunityDetail?opportunityId=3f0bd9f2-b137-40f6-bc6e-5fe764e75acf",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-26T22:33:39.854Z",
+   "postedAt": "2026-12-26T20:11:32.000Z"
+  },
+  {
+   "company": "InterMetro Industries",
+   "title": "Product Management Intern",
+   "location": "Wilkes-Barre, PA",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/e1ea9276fe3a682dd15cd3d2402b9e5e/jobs/281173",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-26T22:33:39.854Z",
+   "postedAt": "2026-12-15T00:00:00.000Z"
+  },
+  {
+   "company": "Marketlab",
+   "title": "Product Management Specialist - New Product Development",
+   "location": "Caledonia, MI",
+   "url": "https://recruiting.ultipro.com/WIN1014WINDQ/JobBoard/712ad02c-e865-4454-b2bd-4169a9068265/OpportunityDetail?opportunityId=27aff6e8-cf66-45f2-989a-00f90f210f97",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-26T22:33:39.854Z",
+   "postedAt": "2026-12-26T19:35:29.000Z"
+  },
   {
    "company": "Identity Digital",
    "title": "Associate Product Manager",
