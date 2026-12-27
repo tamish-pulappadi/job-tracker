@@ -1,13 +1,43 @@
 {
- "generatedAt": "2026-12-27T07:59:15.570Z",
+ "generatedAt": "2026-12-27T15:09:27.628Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=340"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Bask Health",
+   "title": "Junior Product Manager - Patient Experience",
+   "location": "Remote in USA",
+   "url": "https://apply.workable.com/bask-health-1/j/B2F5B4A286/apply",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-27T15:09:27.628Z",
+   "postedAt": "2026-11-11T02:06:19.000Z"
+  },
+  {
+   "company": "CLEAR",
+   "title": "Product Intern - Travel",
+   "location": "NYC",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507148",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-27T15:09:27.628Z",
+   "postedAt": "2026-12-27T04:14:07.000Z"
+  },
+  {
+   "company": "CLEAR",
+   "title": "Product Intern",
+   "location": "NYC",
+   "url": "https://job-boards.greenhouse.io/clear/jobs/8507034",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-27T15:09:27.628Z",
+   "postedAt": "2026-12-27T04:13:31.000Z"
+  },
   {
    "company": "American Society of Anesthesiologists",
    "title": "Quality Summer Intern - Product Management",
@@ -2087,16 +2117,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-10-23T19:09:58.690Z",
    "postedAt": "2026-10-23T14:10:56.000Z"
-  },
-  {
-   "company": "Jampack AI",
-   "title": "Founding Product Engineer",
-   "location": "NYC",
-   "url": "https://jobs.ashbyhq.com/jampack-ai/8668f920-0640-42b9-8bb4-d322c14e97a9/application?embed=true",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-10-23T15:01:28.923Z",
-   "postedAt": "2026-09-16T14:19:27.000Z"
   },
   {
    "company": "Alto-Shaam",
