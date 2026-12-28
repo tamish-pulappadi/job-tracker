@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T23:15:23.413Z",
+ "generatedAt": "2026-12-28T03:01:13.349Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,26 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Petmate",
+   "title": "Associate Product Manager - Consumer Goods",
+   "location": "Arlington, TX",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2c76d2e1-c61d-4510-9dd1-da12bce5a54c&jobId=9201243687224_1&requisitionId=9201243687224_1",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-28T03:01:13.349Z",
+   "postedAt": "2026-12-28T00:03:48.000Z"
+  },
+  {
+   "company": "Tacony",
+   "title": "Associate Product Manager",
+   "location": "Fenton, MO",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=6c78c9c0-056f-440c-91d2-2fe76f77061b&jobId=9201221153444_94&requisitionId=9201221153444_94",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-28T03:01:13.349Z",
+   "postedAt": "2026-12-27T23:57:45.000Z"
+  },
   {
    "company": "Bask Health",
    "title": "Junior Product Manager - Patient Experience",
