@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T11:16:01.089Z",
+ "generatedAt": "2026-12-28T21:37:02.434Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,56 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Apex Tool Group",
+   "title": "Product Management Intern",
+   "location": "Hunt Valley, Cockeysville, MD",
+   "url": "https://careers.apextoolgroup.com/job/Hunt-Valley-Product-Management-Intern-GEARWRENCH-MD-21031/1459668300/?ats=successfactors",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-28T21:37:02.434Z",
+   "postedAt": "2026-12-28T19:26:09.000Z"
+  },
+  {
+   "company": "AriensCo",
+   "title": "Product Management Intern",
+   "location": "Brillion, WI",
+   "url": "https://arienscompany.wd5.myworkdayjobs.com/external/job/WI---Brillion/Product-Management-Intern_R-04353",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-28T21:37:02.434Z",
+   "postedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "company": "Leonardo DRS",
+   "title": "Product Engineer New Grad",
+   "location": "Dallas, TX",
+   "url": "https://careers.leonardodrs.com/job/Dallas-Product-Engineer-New-Grad-TX-75243/1449792200/?ats=successfactors",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-28T21:37:02.434Z",
+   "postedAt": "2026-12-28T19:20:56.000Z"
+  },
+  {
+   "company": "Leonardo DRS",
+   "title": "Product Engineer",
+   "location": "Dallas, TX",
+   "url": "https://careers.leonardodrs.com/job/Dallas-Product-Engineer-TX-75243/1404212500/?ats=successfactors",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-28T21:37:02.434Z",
+   "postedAt": "2026-12-28T19:20:51.000Z"
+  },
+  {
+   "company": "NIKSUN",
+   "title": "Junior Engineer, Product Management",
+   "location": "Princeton, NJ",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=93255b69-ce44-4514-81d7-ad6c3af766a4&jobId=9207477132141_4&requisitionId=9207477132141_4",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-28T21:37:02.434Z",
+   "postedAt": "2026-12-28T19:10:34.000Z"
+  },
   {
    "company": "Petmate",
    "title": "Associate Product Manager - Consumer Goods",
@@ -157,16 +207,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-12-26T14:10:56.712Z",
    "postedAt": "2026-12-26T11:22:21.000Z"
-  },
-  {
-   "company": "MACOM",
-   "title": "Product Engineer - RF/MMIC",
-   "location": "Lowell, MA",
-   "url": "https://macomtech.csod.com/ux/ats/careersite/4/requisition/3579/application?c=macomtech",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-12-26T14:10:56.712Z",
-   "postedAt": "2026-12-26T11:22:19.000Z"
   },
   {
    "company": "MACOM",
@@ -889,16 +929,6 @@
    "postedAt": "2026-12-10T00:00:00.000Z"
   },
   {
-   "company": "Businessolver",
-   "title": "Product Manager Intern - Accounting Majors",
-   "location": "Remote in USA",
-   "url": "https://www.businessolver.com/careers/openings/?gh_jid=8360510",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-10T04:05:21.225Z",
-   "postedAt": "2026-12-09T18:22:41.000Z"
-  },
-  {
    "company": "Constellation Brands",
    "title": "Sales Enablement Product Management Intern",
    "location": "Rochester, NY; Chicago, IL; San Antonio, TX",
@@ -1137,16 +1167,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-02T17:01:36.746Z",
    "postedAt": "2026-12-01T21:25:45.000Z"
-  },
-  {
-   "company": "Trimble",
-   "title": "Product Management Intern",
-   "location": "Westminster, CO",
-   "url": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---CO-Westminster/Product-Management-Intern_R58296",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-02T17:01:36.746Z",
-   "postedAt": "2026-12-01T00:00:00.000Z"
   },
   {
    "company": "Veradigm",
