@@ -1,13 +1,23 @@
 {
- "generatedAt": "2026-12-29T12:04:19.488Z",
+ "generatedAt": "2026-12-29T19:53:53.803Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=160"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Klein Tools",
+   "title": "Product Management Intern",
+   "location": "Lincolnshire, IL",
+   "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13503",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-29T19:53:53.803Z",
+   "postedAt": "2026-12-08T07:00:00.000Z"
+  },
   {
    "company": "iCIMS",
    "title": "Product Management Intern - Summer 2027",
@@ -339,16 +349,6 @@
    "postedAt": "2026-12-08T07:00:00.000Z"
   },
   {
-   "company": "Klein Tools",
-   "title": "Product Management Intern",
-   "location": "Lincolnshire, IL",
-   "url": "https://jobs.dayforcehcm.com/en-US/zahgroup/CANDIDATEPORTAL/jobs/13506",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-26T01:06:32.985Z",
-   "postedAt": "2026-12-16T07:00:00.000Z"
-  },
-  {
    "company": "BetaNXT",
    "title": "Product Engineering Intern",
    "location": "Cary, NC",
@@ -549,16 +549,6 @@
    "postedAt": "2026-12-21T00:00:00.000Z"
   },
   {
-   "company": "T-Mobile",
-   "title": "Product Manager Intern - AI Consumer Services",
-   "location": "Bellevue, WA",
-   "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-21T23:43:24.196Z",
-   "postedAt": "2026-12-21T00:00:00.000Z"
-  },
-  {
    "company": "Vicor",
    "title": "Associate Electrical Design Product Engineer",
    "location": "Andover, MA",
@@ -727,16 +717,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-17T08:52:05.276Z",
    "postedAt": "2026-11-13T23:02:50.000Z"
-  },
-  {
-   "company": "Qualcomm",
-   "title": "Product Management Intern",
-   "location": "Seattle, WA; Louisville, KY; Austin, TX; Irvine, CA; Raleigh, NC; Santa Clara, CA; Bridgewater, NJ; Boxborough, MA; NYC; Chandler, AZ; Boulder, CO; San Diego, CA",
-   "url": "https://qualcomm.eightfold.ai/careers/job/446720741706",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-17T08:52:05.276Z",
-   "postedAt": "2026-09-18T22:24:28.000Z"
   },
   {
    "company": "Hewlett Packard Enterprise",
@@ -1547,6 +1527,16 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-18T03:45:26.340Z",
    "postedAt": "2026-11-17T23:36:40.000Z"
+  },
+  {
+   "company": "Salesforce",
+   "title": "Product Management Intern - Product Management",
+   "location": "SF; NYC",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-11-17T22:16:54.867Z",
+   "postedAt": "2026-11-06T00:00:00.000Z"
   },
   {
    "company": "Bound",
