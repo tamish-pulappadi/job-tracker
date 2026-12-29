@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-29T03:58:56.764Z",
+ "generatedAt": "2026-12-29T12:04:19.488Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=160"
  ],
  "jobs": [
   {
@@ -627,16 +627,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-19T02:24:33.600Z",
    "postedAt": "2026-12-18T21:04:44.000Z"
-  },
-  {
-   "company": "Santander",
-   "title": "Digital Product Management & Transformation Intern",
-   "location": "Miami, FL; NYC",
-   "url": "https://santander.wd3.myworkdayjobs.com/SantanderCareers/job/New-York/XMLNAME-2027-Digital-Product-Management---Transformation-Intern_Req1642856",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-19T02:24:33.600Z",
-   "postedAt": "2026-12-18T00:00:00.000Z"
   },
   {
    "company": "Medline",
