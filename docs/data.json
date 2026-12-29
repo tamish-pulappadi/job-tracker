@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T21:37:02.434Z",
+ "generatedAt": "2026-12-29T03:58:56.764Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,46 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "iCIMS",
+   "title": "Product Management Intern - Summer 2027",
+   "location": "Holmdel, NJ",
+   "url": "https://icims.pinpointhq.com/en/postings/6b95849e-bb5b-4920-9abd-0cd96da3e24f?ats=pinpointhq",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-29T03:58:56.764Z",
+   "postedAt": "2026-11-06T14:38:45.000Z"
+  },
+  {
+   "company": "NVIDIA",
+   "title": "Product Management MBA Intern - Gaming, Content Creation, And PC AI",
+   "location": "United States",
+   "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Product-Management-MBA-Intern--Gaming--Content-Creation--and-PC-AI---Summer-2027_JR2028420",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-29T03:58:56.764Z",
+   "postedAt": "2026-12-28T00:00:00.000Z"
+  },
+  {
+   "company": "Progress Rail",
+   "title": "Product Management Intern - Student Support",
+   "location": "La Grange, IL",
+   "url": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=771475",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-29T03:58:56.764Z",
+   "postedAt": "2026-12-29T01:45:08.000Z"
+  },
+  {
+   "company": "Treatspace",
+   "title": "Associate Full-Stack Product Engineer",
+   "location": "Pittsburgh, PA",
+   "url": "https://treatspace.applytojob.com/apply/bEPGfhaSO9/Associate-FullStack-Product-Engineer-AIForward",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-29T03:58:56.764Z",
+   "postedAt": "2026-12-29T01:46:17.000Z"
+  },
   {
    "company": "Apex Tool Group",
    "title": "Product Management Intern",
@@ -1139,16 +1179,6 @@
    "postedAt": "2026-12-03T00:00:00.000Z"
   },
   {
-   "company": "Arch Capital Group",
-   "title": "Digital Product Management Intern",
-   "location": "Greensboro, NC",
-   "url": "https://archgroup.wd1.myworkdayjobs.com/careers/job/Greensboro-NC-United-States-of-America/Digital-Product-Management-Intern_R26_1134",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-03T18:47:43.764Z",
-   "postedAt": "2026-12-02T00:00:00.000Z"
-  },
-  {
    "company": "Lennox International",
    "title": "Product Management Intern",
    "location": "Richardson, TX",
@@ -1459,16 +1489,6 @@
    "postedAt": "2026-11-20T23:39:33.000Z"
   },
   {
-   "company": "TransCore",
-   "title": "Associate Product Manager",
-   "location": "Atlanta, GA",
-   "url": "https://recruiting2.ultipro.com/TRA1034TNSC/JobBoard/0885e26f-46c3-45cc-8f3a-b849c09d3bdd/OpportunityDetail?opportunityId=55e32159-4c95-48ea-bb03-01dbca8391c3",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-11-21T03:56:41.264Z",
-   "postedAt": "2026-11-20T23:58:29.000Z"
-  },
-  {
    "company": "VanEck",
    "title": "ETF Product Intern",
    "location": "NYC",
@@ -1657,16 +1677,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-12T17:27:46.661Z",
    "postedAt": "2026-10-15T00:00:00.000Z"
-  },
-  {
-   "company": "Illinois Tool Works",
-   "title": "Product Management Intern",
-   "location": "Troy, MI",
-   "url": "https://itw.wd5.myworkdayjobs.com/external/job/Troy---101-Trade-Sq-E/Product-Management-Intern---Summer-2026_JR10105",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-12T17:27:46.661Z",
-   "postedAt": "2026-09-15T00:00:00.000Z"
   },
   {
    "company": "InsCipher",
@@ -2719,16 +2729,6 @@
    "postedAt": "2026-09-16T01:31:40.000Z"
   },
   {
-   "company": "Illinois Tool Works",
-   "title": "Product Management Intern",
-   "location": "Troy, OH",
-   "url": "https://careers.itw.com/global/en/job/JR10105",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-16T00:54:48.541Z",
-   "postedAt": "2026-09-15T22:22:22.000Z"
-  },
-  {
    "company": "Stripe",
    "title": "Product Manager: New Grad Accelerator",
    "location": "San Francisco, New York City, Seattle",
@@ -2926,16 +2926,6 @@
    "kind": "intern",
    "source": "Simplify Internships",
    "firstSeen": "2026-09-02T08:56:17.735Z",
-   "postedAt": "2026-09-01T00:00:00.000Z"
-  },
-  {
-   "company": "Vanguard",
-   "title": "Technical Product Manager Intern",
-   "location": "Dallas, TX; Malvern, PA; Charlotte, NC",
-   "url": "https://vanguard.wd5.myworkdayjobs.com/en-US/vanguard_external/job/Malvern-PA/College-to-Corporate-IT-Internship---Technical-Product-Manager_181969",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-09-01T22:02:53.381Z",
    "postedAt": "2026-09-01T00:00:00.000Z"
   },
   {
