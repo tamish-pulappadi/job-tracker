@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T15:40:48.938Z",
+ "generatedAt": "2026-12-30T21:39:51.479Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,16 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Muon Space",
+   "title": "Product Management Intern - Information Systems",
+   "location": "San Jose, CA",
+   "url": "https://job-boards.greenhouse.io/muonspace/jobs/5341005007",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-30T21:39:51.479Z",
+   "postedAt": "2026-12-30T17:42:04.000Z"
+  },
   {
    "company": "Duravant",
    "title": "Technical Product Manager",
@@ -1429,6 +1439,16 @@
    "postedAt": "2026-11-19T00:00:00.000Z"
   },
   {
+   "company": "First Merchants Bank",
+   "title": "Treasury Management Product Intern",
+   "location": "Columbus, OH",
+   "url": "https://recruiting.ultipro.com/FIR1024FRME/JobBoard/d8ba2a8e-910f-42cf-9614-28c6f0ccdee4/OpportunityDetail?opportunityId=affbbaee-6ee2-45f7-a52b-7accf4458029",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-11-21T03:56:41.264Z",
+   "postedAt": "2026-11-20T23:21:27.000Z"
+  },
+  {
    "company": "iCapital Network",
    "title": "Product Management Intern",
    "location": "NYC",
@@ -1457,6 +1477,16 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-11-21T03:56:41.264Z",
    "postedAt": "2026-11-20T23:39:33.000Z"
+  },
+  {
+   "company": "TransCore",
+   "title": "Associate Product Manager",
+   "location": "Atlanta, GA",
+   "url": "https://recruiting2.ultipro.com/TRA1034TNSC/JobBoard/0885e26f-46c3-45cc-8f3a-b849c09d3bdd/OpportunityDetail?opportunityId=55e32159-4c95-48ea-bb03-01dbca8391c3",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-11-21T03:56:41.264Z",
+   "postedAt": "2026-11-20T23:58:29.000Z"
   },
   {
    "company": "VanEck",
@@ -3047,16 +3077,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-08-22T02:20:18.205Z",
    "postedAt": "2026-08-22T01:19:22.000Z"
-  },
-  {
-   "company": "Analog Devices",
-   "title": "Product Engineer - Product Development",
-   "location": "Wilmington, MA; Durham, NC",
-   "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-MA-Wilmington/Associate-Product-Engineer--Product-Development-_R265304",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-08-21T22:43:05.594Z",
-   "postedAt": "2026-08-21T00:00:00.000Z"
   },
   {
    "company": "TikTok",
