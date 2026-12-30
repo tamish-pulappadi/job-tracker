@@ -1,13 +1,34 @@
 {
- "generatedAt": "2026-12-29T19:53:53.803Z",
+ "generatedAt": "2026-12-30T01:01:53.202Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0",
+  "Palantir: The operation was aborted due to timeout"
  ],
  "jobs": [
+  {
+   "company": "Duravant",
+   "title": "Technical Product Manager",
+   "location": "Wood Dale, IL",
+   "url": "https://www.paycomonline.net/v4/ats/web.php/portal/1b9eb1b245fa27e0bb863025ec5d59f2/jobs/145652",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-30T01:01:53.202Z",
+   "postedAt": "2026-12-22T00:00:00.000Z"
+  },
+  {
+   "company": "Salesforce",
+   "title": "Product Management Intern - Enterprise Security",
+   "location": "Seattle, WA; SF; Bellevue, WA",
+   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-30T01:01:53.202Z",
+   "postedAt": "2026-12-29T00:00:00.000Z"
+  },
   {
    "company": "Klein Tools",
    "title": "Product Management Intern",
@@ -469,16 +490,6 @@
    "postedAt": "2026-12-25T15:18:02.000Z"
   },
   {
-   "company": "Hilco Vision",
-   "title": "Associate Product Manager",
-   "location": "Mansfield, MA",
-   "url": "https://recruiting.ultipro.com/hil1002hilsi/JobBoard/f7653c37-e48e-46f2-a00f-3047f02f0932/OpportunityDetail?opportunityId=a0713054-7c77-467f-b366-12ae1e3871ad",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-12-25T08:22:43.770Z",
-   "postedAt": "2026-12-25T02:56:18.000Z"
-  },
-  {
    "company": "Consumers Credit Union",
    "title": "Product Management Intern",
    "location": "Lake Forest, IL",
@@ -687,16 +698,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-12-18T02:32:50.071Z",
    "postedAt": "2026-12-17T23:50:10.000Z"
-  },
-  {
-   "company": "SciPlay",
-   "title": "Associate Product Manager",
-   "location": "Austin, TX",
-   "url": "https://lnw.wd5.myworkdayjobs.com/en-US/SciPlayExternalCareersSite/job/Austin-Texas/Monetization-Analyst_R322871",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-12-17T23:20:25.644Z",
-   "postedAt": "2026-12-17T19:44:08.000Z"
   },
   {
    "company": "State Street",
@@ -1007,6 +1008,16 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-08T03:53:40.208Z",
    "postedAt": "2026-12-07T00:00:00.000Z"
+  },
+  {
+   "company": "Elevate Semiconductor",
+   "title": "Product Engineer",
+   "location": "San Diego, CA",
+   "url": "https://apply.workable.com/elevate-semiconductor/j/B3BB5C4982/apply",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-08T03:53:40.208Z",
+   "postedAt": "2026-12-07T20:15:54.000Z"
   },
   {
    "company": "NVIDIA",
@@ -1527,16 +1538,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-18T03:45:26.340Z",
    "postedAt": "2026-11-17T23:36:40.000Z"
-  },
-  {
-   "company": "Salesforce",
-   "title": "Product Management Intern - Product Management",
-   "location": "SF; NYC",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management_JR367659-1",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-17T22:16:54.867Z",
-   "postedAt": "2026-11-06T00:00:00.000Z"
   },
   {
    "company": "Bound",
@@ -2537,16 +2538,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-10-01T23:09:56.334Z",
    "postedAt": "2026-10-01T22:08:03.000Z"
-  },
-  {
-   "company": "CoStar Group",
-   "title": "Associate Product Manager",
-   "location": "Sunnyvale, CA",
-   "url": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/Sunnyvale-US/Associate-Product-Manager---Sunnyvale--CA_R39946",
-   "kind": "newgrad",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-10-01T23:09:56.334Z",
-   "postedAt": "2026-10-01T00:00:00.000Z"
   },
   {
    "company": "Adobe",
