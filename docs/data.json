@@ -1,12 +1,11 @@
 {
- "generatedAt": "2026-12-30T01:01:53.202Z",
+ "generatedAt": "2026-12-30T07:51:36.865Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0",
-  "Palantir: The operation was aborted due to timeout"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=40"
  ],
  "jobs": [
   {
@@ -698,16 +697,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-12-18T02:32:50.071Z",
    "postedAt": "2026-12-17T23:50:10.000Z"
-  },
-  {
-   "company": "State Street",
-   "title": "Product Intern - Data Intelligence",
-   "location": "Boston, MA",
-   "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Product-Team---Data-Intelligence---Summer-Internship-2027_R-802496",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-17T19:57:26.109Z",
-   "postedAt": "2026-12-17T00:00:00.000Z"
   },
   {
    "company": "NetApp",
