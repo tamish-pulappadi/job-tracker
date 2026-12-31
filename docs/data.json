@@ -1,13 +1,23 @@
 {
- "generatedAt": "2026-12-31T16:54:29.950Z",
+ "generatedAt": "2026-12-31T22:26:19.555Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
   "Cursor: 404 https://api.ashbyhq.com/posting-api/job-board/cursor",
   "Instabase: 404 https://boards-api.greenhouse.io/v1/boards/instabase/jobs",
-  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=20"
+  "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "TikTok",
+   "title": "Product Manager - AI Agents & Creator Matchmaking",
+   "location": "San Jose, CA",
+   "url": "https://lifeattiktok.com/search/7725198652123138309",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-31T22:26:19.555Z",
+   "postedAt": "2026-12-31T19:53:49.000Z"
+  },
   {
    "company": "Clever Devices",
    "title": "Associate – Product Management",
@@ -1457,16 +1467,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-11-23T00:37:00.272Z",
    "postedAt": "2026-11-19T00:00:00.000Z"
-  },
-  {
-   "company": "First Merchants Bank",
-   "title": "Treasury Management Product Intern",
-   "location": "Columbus, OH",
-   "url": "https://recruiting.ultipro.com/FIR1024FRME/JobBoard/d8ba2a8e-910f-42cf-9614-28c6f0ccdee4/OpportunityDetail?opportunityId=affbbaee-6ee2-45f7-a52b-7accf4458029",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-11-21T03:56:41.264Z",
-   "postedAt": "2026-11-20T23:21:27.000Z"
   },
   {
    "company": "iCapital Network",
