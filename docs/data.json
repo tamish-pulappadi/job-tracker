@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T21:39:51.479Z",
+ "generatedAt": "2026-12-31T01:56:03.626Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,26 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "Clever Devices",
+   "title": "Associate – Product Management",
+   "location": "Woodbury, NY",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=a8470f6a-8e49-4f4f-816d-03db54cb3eac&jobId=9201324960337_6&requisitionId=9201324960337_6",
+   "kind": "newgrad",
+   "source": "Simplify New Grad",
+   "firstSeen": "2026-12-31T01:56:03.626Z",
+   "postedAt": "2026-12-31T00:07:56.000Z"
+  },
+  {
+   "company": "TE Connectivity",
+   "title": "Product Manager Intern",
+   "location": "Middletown, PA",
+   "url": "https://careers.te.com/job/MIDDLETOWN-Product-Manager-Intern-PA-_/1461925800/?ats=successfactors",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2026-12-31T01:56:03.626Z",
+   "postedAt": "2026-12-30T23:45:23.000Z"
+  },
   {
    "company": "Muon Space",
    "title": "Product Management Intern - Information Systems",
