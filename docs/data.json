@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T02:59:28.260Z",
+ "generatedAt": "2027-01-01T10:48:29.743Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -2507,16 +2507,6 @@
    "source": "Simplify New Grad",
    "firstSeen": "2026-10-04T14:21:36.392Z",
    "postedAt": "2026-07-10T00:00:00.000Z"
-  },
-  {
-   "company": "Prosper AI",
-   "title": "AI Product Manager",
-   "location": "Barcelona, Spain; NYC",
-   "url": "https://jobs.ashbyhq.com/prosper-ai/7ad5dfff-0dd8-4e05-99ea-716cac730b30/application?embed=true",
-   "kind": "newgrad",
-   "source": "Simplify New Grad",
-   "firstSeen": "2026-10-04T14:21:36.392Z",
-   "postedAt": "2026-06-29T22:08:48.000Z"
   },
   {
    "company": "C3.ai",
