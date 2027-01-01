@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T10:48:29.743Z",
+ "generatedAt": "2027-01-01T18:39:43.666Z",
  "companiesTracked": 94,
  "failures": [
   "Amplitude: 404 https://boards-api.greenhouse.io/v1/boards/amplitude/jobs",
@@ -8,6 +8,26 @@
   "Visa: 429 https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs offset=0"
  ],
  "jobs": [
+  {
+   "company": "ASTM International",
+   "title": "Product Management Intern",
+   "location": "Remote in USA",
+   "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=cb316e90-dff0-482d-84cc-2f99849ec539&jobId=9202099531856_1&requisitionId=9202099531856_1",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2027-01-01T18:39:43.666Z",
+   "postedAt": "2027-01-01T10:54:20.000Z"
+  },
+  {
+   "company": "The Church of Jesus Christ of Latter-day Saints",
+   "title": "Product Management Technical Intern",
+   "location": "Riverton, UT",
+   "url": "https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379290",
+   "kind": "intern",
+   "source": "Simplify Internships",
+   "firstSeen": "2027-01-01T18:39:43.666Z",
+   "postedAt": "2027-01-01T11:29:08.000Z"
+  },
   {
    "company": "TikTok",
    "title": "Product Manager - AI Agents & Creator Matchmaking",
@@ -367,16 +387,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-26T14:10:56.712Z",
    "postedAt": "2026-12-07T07:00:00.000Z"
-  },
-  {
-   "company": "Panduit",
-   "title": "Product Management Intern",
-   "location": "Tinley Park, IL",
-   "url": "https://panduit.wd1.myworkdayjobs.com/InternCoOp/job/USA-IL-Tinley-Park-WHQ/Product-Management-Intern_R-30438",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-26T14:10:56.712Z",
-   "postedAt": "2026-12-03T00:00:00.000Z"
   },
   {
    "company": "St. Louis CITY SC",
@@ -937,16 +947,6 @@
    "source": "Simplify Internships",
    "firstSeen": "2026-12-12T02:58:16.822Z",
    "postedAt": "2026-12-11T23:26:15.000Z"
-  },
-  {
-   "company": "Western Governors University",
-   "title": "Software Product Intern",
-   "location": "Salt Lake City, UT",
-   "url": "https://wgu.wd5.myworkdayjobs.com/External/job/Salt-Lake-City-UT/Technical-Intern_JR-026378",
-   "kind": "intern",
-   "source": "Simplify Internships",
-   "firstSeen": "2026-12-12T02:58:16.822Z",
-   "postedAt": "2026-12-11T00:00:00.000Z"
   },
   {
    "company": "Micron Technology",
